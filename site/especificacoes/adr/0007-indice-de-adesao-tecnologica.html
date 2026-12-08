@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADR-0007: Índice de Adesão Tecnológica (IAT) dos atores públicos · Inteligência para o Bem Comum</title>
+<meta name="description" content="O público adota as ondas tecnológicas (processadores, software, internet, redes e mensageiros, IA) antes dos mandatos, partidos e órgãos. A TIC Governo 2025 registra IA em 59% dos órgãos federais e es">
+<link rel="canonical" href="https://bemcomum.app/especificacoes/adr/0007-indice-de-adesao-tecnologica">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Inteligência para o Bem Comum">
+<meta property="og:title" content="ADR-0007: Índice de Adesão Tecnológica (IAT) dos atores públicos">
+<meta property="og:description" content="O público adota as ondas tecnológicas (processadores, software, internet, redes e mensageiros, IA) antes dos mandatos, partidos e órgãos. A TIC Governo 2025 registra IA em 59% dos órgãos federais e es">
+<meta property="og:url" content="https://bemcomum.app/especificacoes/adr/0007-indice-de-adesao-tecnologica">
+<meta name="theme-color" content="#0B7A75">
+<meta property="og:image" content="https://bemcomum.app/identidade/compartilhamento.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../fontes/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../../identidade/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="barra">
+<a class="marca" href="../../index.html" aria-label="Bem Comum, página inicial"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="17" fill="#0B7A75"/><circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity=".85"/><path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity=".9"/><path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav class="nav-desktop" aria-label="Principal"><a href="../../index.html">Início</a><a href="../../como-funciona.html">Como funciona</a><a href="../../ia-transparente.html">IA transparente</a><a href="../../eleitores.html">Eleitores</a><a href="../../parlamentares.html">Parlamentares</a><a href="../../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../../documentos.html">Documentos</a></nav>
+<details class="nav-movel"><summary aria-label="Abrir menu">Menu</summary><nav aria-label="Principal"><a href="../../index.html">Início</a><a href="../../como-funciona.html">Como funciona</a><a href="../../ia-transparente.html">IA transparente</a><a href="../../eleitores.html">Eleitores</a><a href="../../parlamentares.html">Parlamentares</a><a href="../../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../../documentos.html">Documentos</a></nav></details>
+</div></header>
+<div class="status" role="note"><p><strong>Em construção:</strong> ainda não há perfis nem selos publicados. Primeiro ciclo público previsto para o fim de 2027. <a href="../../especificacoes/roadmap.html">Ver cronograma</a></p></div>
+<main id="conteudo">
+<p class="trilha"><a href="../../index.html">Início</a> › <a href="../../documentos.html">Documentos</a> › ADR-0007: Índice de Adesão Tecnológica (IAT) dos atores públicos</p><div class="texto-largo">
+<h1 id="adr-0007-indice-de-adesao-tecnologica-iat-dos-atores-publicos">ADR-0007: Índice de Adesão Tecnológica (IAT) dos atores públicos</h1>
+<ul>
+<li><strong>Status:</strong> proposta, em consulta pública por 15 dias</li>
+<li><strong>Data:</strong> 2026-12-08</li>
+<li><strong>Decisores:</strong> fundador, no modo fundador (ADR-0008); conselho, quando instalado</li>
+</ul>
+<h2 id="contexto">Contexto</h2>
+<p>O público adota as ondas tecnológicas (processadores, software, internet, redes e mensageiros, IA) antes dos mandatos, partidos e órgãos. A TIC Governo 2025 registra IA em 59% dos órgãos federais e estaduais, mas na esfera federal 65% usam IA generativa em processos internos e só 29% em serviços ao cidadão. Falta uma medida comparável de quanto cada ator acompanha o público. Ver o <a href="../documento-fundacional.html">documento fundacional</a>, seção 10.</p>
+<h2 id="decisao">Decisão</h2>
+<ol>
+<li>Criar o <strong>IAT</strong>, que dá a cada ator uma nota de maturidade de 0 a 4 em cada onda, com indicadores observáveis em material público:</li>
+</ol>
+<p>IAT_a = Σ b_o · (n_a,o / 4) / Σ b_o</p>
+<p>em que n_a,o é o nível do ator a na onda o e b_o é a parcela do público que já adotou o hábito daquela onda.
+2. Medir também o <strong>atraso de adoção</strong>, em anos, entre a adoção pela maioria do público e o nível 2 do ator.
+3. Para mandatos, o IAT apoia as dimensões D1 a D4. Para partidos e órgãos, é <strong>somente informativo</strong> e nunca gera selo.
+4. Salvaguardas: só material público; mesma regra e mesma data de corte para todos; nota abaixo de 2 passa por revisão humana antes de publicar; nenhum ranking por partido no lançamento; direito de contestação com prova.</p>
+<h2 id="alternativas-consideradas">Alternativas consideradas</h2>
+<div class="tabela"><table>
+<thead>
+<tr>
+<th>Alternativa</th>
+<th>Ganho</th>
+<th>Custo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-rotulo="Alternativa">Ranking de partidos por tecnologia</td>
+<td data-rotulo="Ganho">Comunicação simples</td>
+<td data-rotulo="Custo">Risco de parcialidade percebida; incentivo a disputa de imagem</td>
+</tr>
+<tr>
+<td data-rotulo="Alternativa">Índice ponderado pela adoção do público (escolhido)</td>
+<td data-rotulo="Ganho">Cobra primeiro o que a maioria já faz</td>
+<td data-rotulo="Custo">Exige atualização anual dos pesos</td>
+</tr>
+<tr>
+<td data-rotulo="Alternativa">Medir só mandatos aderentes</td>
+<td data-rotulo="Ganho">Escopo menor</td>
+<td data-rotulo="Custo">Perde a referência comparativa de partidos e órgãos</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="consequencias">Consequências</h2>
+<ul>
+<li>O piloto de 2027 usa 30 mandatos voluntários e um órgão por esfera.</li>
+<li>Resultados comparativos só são publicados após validação de pesos e escala.</li>
+</ul>
+</div>
+<p class="acoes">Fonte desta página: <a href="https://github.com/rstoi/bemcomum/blob/main/especificacoes/adr/0007-indice-de-adesao-tecnologica.md">especificacoes/adr/0007-indice-de-adesao-tecnologica.md</a> · <a href="https://github.com/rstoi/bemcomum/edit/main/especificacoes/adr/0007-indice-de-adesao-tecnologica.md">Sugerir alteração</a> · <a href="../../glossario.html">Glossário</a></p>
+</main>
+<footer><div class="barra">
+<a class="marca" href="../../index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="17" fill="#0B7A75"/><circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity=".85"/><path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity=".9"/><path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav aria-label="Rodapé"><a href="../../especificacoes/documento-fundacional.html">Documento fundacional</a><a href="../../cinco-ondas.html">Cinco ondas</a><a href="../../participe.html">Participe</a><a href="../../especificacoes/codigo-de-conduta.html">Código de Conduta</a><a href="../../especificacoes/metodologia-perfil.html">Metodologia</a><a href="../../GOVERNANCE.html">Governança</a><a href="../../especificacoes/roadmap.html">Cronograma</a><a href="../../perguntas-frequentes.html">Perguntas frequentes</a><a href="../../glossario.html">Glossário</a><a href="../../agentes/index.html">Squad de agentes</a><a href="../../identidade/index.html">Identidade visual</a><a href="../../repositorio.html">Sobre o repositório</a><a href="https://github.com/rstoi/bemcomum">GitHub</a></nav>
+<p>Publicação automática do repositório <a href="https://github.com/rstoi/bemcomum">rstoi/bemcomum</a>. Projeto apartidário, sem financiamento de quem é avaliado. Textos sob CC BY-SA 4.0; código sob MIT.</p>
+</div></footer>
+</body>
+</html>
