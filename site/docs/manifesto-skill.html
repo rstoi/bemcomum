@@ -4,19 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Padrão de manifesto de skill (skill.yaml) · Inteligência para o Bem Comum</title>
-<meta name="description" content="Toda skill tem uma pasta skills/&amp;lt;nome&amp;gt;/ com skill.yaml (manifesto) e README.md (explicação). O padrão segue a lógica de Model Cards (Mitchell et al., 2019) e Datasheets for Datasets (Gebru et al">
+<meta name="description" content="Toda skill tem uma pasta skills/&lt;nome&gt;/ com skill.yaml (manifesto) e README.md (explicação). O padrão segue a lógica de Model Cards (Mitchell et al., 2019) e Datasheets for Datasets (Gebru et al., 202">
 <link rel="canonical" href="https://bemcomum.app/docs/manifesto-skill">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Inteligência para o Bem Comum">
+<meta property="og:title" content="Padrão de manifesto de skill (skill.yaml)">
+<meta property="og:description" content="Toda skill tem uma pasta skills/&lt;nome&gt;/ com skill.yaml (manifesto) e README.md (explicação). O padrão segue a lógica de Model Cards (Mitchell et al., 2019) e Datasheets for Datasets (Gebru et al., 202">
+<meta property="og:url" content="https://bemcomum.app/docs/manifesto-skill">
+<meta name="theme-color" content="#0B7A75">
+<meta property="og:image" content="https://bemcomum.app/identidade/compartilhamento.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fontes/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../identidade/marca.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
-<header><div class="barra"><a class="marca" href="../index.html">Inteligência para o Bem Comum</a>
-<nav><a href="../index.html">Início</a> <a href="../especificacoes/codigo-de-conduta.html">Código de Conduta</a> <a href="../especificacoes/metodologia-perfil.html">Metodologia</a> <a href="../GOVERNANCE.html">Governança</a> <a href="../especificacoes/roadmap.html">Roadmap</a> <a href="../especificacoes/index.html">Especificações</a> <a href="https://github.com/rstoi/bemcomum">GitHub</a></nav></div></header>
-<main>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="barra">
+<a class="marca" href="../index.html" aria-label="Bem Comum, página inicial"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="17" fill="#0B7A75"/><circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity=".85"/><path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity=".9"/><path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav class="nav-desktop" aria-label="Principal"><a href="../index.html">Início</a><a href="../como-funciona.html">Como funciona</a><a href="../ia-transparente.html">IA transparente</a><a href="../eleitores.html">Eleitores</a><a href="../parlamentares.html">Parlamentares</a><a href="../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../documentos.html">Documentos</a></nav>
+<details class="nav-movel"><summary aria-label="Abrir menu">Menu</summary><nav aria-label="Principal"><a href="../index.html">Início</a><a href="../como-funciona.html">Como funciona</a><a href="../ia-transparente.html">IA transparente</a><a href="../eleitores.html">Eleitores</a><a href="../parlamentares.html">Parlamentares</a><a href="../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../documentos.html">Documentos</a></nav></details>
+</div></header>
+<div class="status" role="note"><p><strong>Em construção:</strong> ainda não há perfis nem selos publicados. Primeiro ciclo público previsto para o fim de 2027. <a href="../especificacoes/roadmap.html">Ver cronograma</a></p></div>
+<main id="conteudo">
+<p class="trilha"><a href="../index.html">Início</a> › <a href="../documentos.html">Documentos</a> › Padrão de manifesto de skill (skill.yaml)</p><div class="texto-largo">
 <h1 id="padrao-de-manifesto-de-skill-skillyaml">Padrão de manifesto de skill (<code>skill.yaml</code>)</h1>
 <p>Toda skill tem uma pasta <code>skills/&lt;nome&gt;/</code> com <code>skill.yaml</code> (manifesto) e <code>README.md</code> (explicação). O padrão segue a lógica de <em>Model Cards</em> (Mitchell et al., 2019) e <em>Datasheets for Datasets</em> (Gebru et al., 2021): quem audita precisa saber o que entra, o que sai, como foi avaliado e onde a skill falha.</p>
 <h2 id="campos-obrigatorios">Campos obrigatórios</h2>
-<table>
+<div class="tabela"><table>
 <thead>
 <tr>
 <th>Campo</th>
@@ -25,55 +41,55 @@
 </thead>
 <tbody>
 <tr>
-<td><code>nome</code>, <code>versao</code></td>
-<td>Identificador e versão semântica</td>
+<td data-rotulo="Campo"><code>nome</code>, <code>versao</code></td>
+<td data-rotulo="Conteúdo">Identificador e versão semântica</td>
 </tr>
 <tr>
-<td><code>descricao</code></td>
-<td>Uma frase sobre o que a skill produz</td>
+<td data-rotulo="Campo"><code>descricao</code></td>
+<td data-rotulo="Conteúdo">Uma frase sobre o que a skill produz</td>
 </tr>
 <tr>
-<td><code>camada</code></td>
-<td><code>coleta</code>, <code>extracao</code>, <code>calculo</code> ou <code>verificacao</code></td>
+<td data-rotulo="Campo"><code>camada</code></td>
+<td data-rotulo="Conteúdo"><code>coleta</code>, <code>extracao</code>, <code>calculo</code> ou <code>verificacao</code></td>
 </tr>
 <tr>
-<td><code>afeta_perfil</code></td>
-<td><code>true</code> se a saída alimenta indicador de pessoa; nesse caso, <code>revisao_humana</code> é obrigatório</td>
+<td data-rotulo="Campo"><code>afeta_perfil</code></td>
+<td data-rotulo="Conteúdo"><code>true</code> se a saída alimenta indicador de pessoa; nesse caso, <code>revisao_humana</code> é obrigatório</td>
 </tr>
 <tr>
-<td><code>entradas</code>, <code>saidas</code></td>
-<td>Caminho do JSON Schema versionado de cada uma</td>
+<td data-rotulo="Campo"><code>entradas</code>, <code>saidas</code></td>
+<td data-rotulo="Conteúdo">Caminho do JSON Schema versionado de cada uma</td>
 </tr>
 <tr>
-<td><code>fontes</code></td>
-<td>Endpoints oficiais, frequência de coleta, licença do dado</td>
+<td data-rotulo="Campo"><code>fontes</code></td>
+<td data-rotulo="Conteúdo">Endpoints oficiais, frequência de coleta, licença do dado</td>
 </tr>
 <tr>
-<td><code>modelo</code></td>
-<td><code>null</code> se determinística; senão provedor, modelo e versão fixados, caminho do prompt versionado, parâmetros</td>
+<td data-rotulo="Campo"><code>modelo</code></td>
+<td data-rotulo="Conteúdo"><code>null</code> se determinística; senão provedor, modelo e versão fixados, caminho do prompt versionado, parâmetros</td>
 </tr>
 <tr>
-<td><code>avaliacao</code></td>
-<td>Conjunto de teste, métrica, resultado da versão vigente, limiar mínimo para merge</td>
+<td data-rotulo="Campo"><code>avaliacao</code></td>
+<td data-rotulo="Conteúdo">Conjunto de teste, métrica, resultado da versão vigente, limiar mínimo para merge</td>
 </tr>
 <tr>
-<td><code>limitacoes</code></td>
-<td>Casos conhecidos de erro ou não aplicação</td>
+<td data-rotulo="Campo"><code>limitacoes</code></td>
+<td data-rotulo="Conteúdo">Casos conhecidos de erro ou não aplicação</td>
 </tr>
 <tr>
-<td><code>revisao_humana</code></td>
-<td>Quando ocorre e quem revisa</td>
+<td data-rotulo="Campo"><code>revisao_humana</code></td>
+<td data-rotulo="Conteúdo">Quando ocorre e quem revisa</td>
 </tr>
 <tr>
-<td><code>responsaveis</code></td>
-<td>Mantenedores</td>
+<td data-rotulo="Campo"><code>responsaveis</code></td>
+<td data-rotulo="Conteúdo">Mantenedores</td>
 </tr>
 <tr>
-<td><code>licenca</code></td>
-<td>Do código da skill</td>
+<td data-rotulo="Campo"><code>licenca</code></td>
+<td data-rotulo="Conteúdo">Do código da skill</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Modelo pronto: <a href="https://github.com/rstoi/bemcomum/blob/main/skills/_modelo/skill.yaml"><code>skills/_modelo/skill.yaml</code></a>.</p>
 <h2 id="regras">Regras</h2>
 <ul>
@@ -81,10 +97,13 @@
 <li>Skill com <code>afeta_perfil: true</code> não entra em produção sem resultado de avaliação acima do limiar declarado.</li>
 <li>Mudança de <code>modelo</code> ou de prompt é mudança de extração: exige 2 mantenedores e nova rodada de avaliação (GOVERNANCE.md).</li>
 </ul>
+</div>
+<p class="acoes">Fonte desta página: <a href="https://github.com/rstoi/bemcomum/blob/main/docs/manifesto-skill.md">docs/manifesto-skill.md</a> · <a href="https://github.com/rstoi/bemcomum/edit/main/docs/manifesto-skill.md">Sugerir alteração</a> · <a href="../glossario.html">Glossário</a></p>
 </main>
 <footer><div class="barra">
-<p>Publicação automática do repositório <a href="https://github.com/rstoi/bemcomum">rstoi/bemcomum</a> · <a href="https://github.com/rstoi/bemcomum/blob/main/docs/manifesto-skill.md">ver esta página no GitHub</a>.
-Projeto apartidário. Conteúdo sob CC BY-SA 4.0; código sob MIT (<a href="../LICENSING.html">licenciamento</a>).</p>
+<a class="marca" href="../index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="17" fill="#0B7A75"/><circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity=".85"/><path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity=".9"/><path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav aria-label="Rodapé"><a href="../especificacoes/codigo-de-conduta.html">Código de Conduta</a><a href="../especificacoes/metodologia-perfil.html">Metodologia</a><a href="../GOVERNANCE.html">Governança</a><a href="../especificacoes/roadmap.html">Cronograma</a><a href="../perguntas-frequentes.html">Perguntas frequentes</a><a href="../glossario.html">Glossário</a><a href="../agentes/index.html">Squad de agentes</a><a href="../identidade/index.html">Identidade visual</a><a href="../repositorio.html">Sobre o repositório</a><a href="https://github.com/rstoi/bemcomum">GitHub</a></nav>
+<p>Publicação automática do repositório <a href="https://github.com/rstoi/bemcomum">rstoi/bemcomum</a>. Projeto apartidário, sem financiamento de quem é avaliado. Textos sob CC BY-SA 4.0; código sob MIT.</p>
 </div></footer>
 </body>
 </html>

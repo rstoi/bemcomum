@@ -4,7 +4,7 @@ Documentos vivos. Licença CC BY-SA 4.0.
 
 | Documento | Conteúdo |
 |---|---|
-| [Código de Conduta v0.2](codigo-de-conduta.md) | Compromissos do aderente, prazos, verificação |
+| [Código de Conduta v0.3](codigo-de-conduta.md) | Compromissos do aderente, prazos, verificação |
 | [Metodologia do perfil](metodologia-perfil.md) | Dimensões, indicadores, selo, incerteza, auditoria de neutralidade |
 | [Política de contestação](politica-contestacao.md) | Revisão humana, prazos, linguagem de publicação |
 | [Regulamento de uso do selo](regulamento-uso-selo.md) | Condições de exibição |
@@ -20,5 +20,6 @@ Documentos vivos. Licença CC BY-SA 4.0.
 | [0002](adr/0002-ia-confinada-e-reprodutibilidade.md) | IA confinada; cálculo reprodutível | Proposta |
 | [0003](adr/0003-independencia-financeira.md) | Nenhuma receita de quem é avaliado | Proposta |
 | [0004](adr/0004-licenciamento.md) | Licenças por tipo de conteúdo; marca do selo | Proposta |
+| [0005](adr/0005-transparencia-no-uso-de-ia.md) | Dimensão D4: transparência no uso de IA | Proposta |
 
 Todo o histórico permanece público.

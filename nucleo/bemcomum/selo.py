@@ -5,7 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from enum import Enum
 
-from .eventos import DIMENSOES
+from .eventos import DIMENSOES, DIMENSOES_SELO_OBRIGATORIAS
 from .perfil import Perfil
 
 
@@ -27,7 +27,7 @@ class ResultadoSelo:
 
 
 def avaliar_selo(perfil: Perfil, limiares: dict[str, float] | None) -> ResultadoSelo:
-    """Selo só se TODAS as dimensões atingem seu limiar com o intervalo de 90% inteiro acima dele.
+    """Selo só se TODAS as dimensões avaliadas (D1-D3 sempre; D4 quando houver limiar) atingem seu limiar com o intervalo de 90% inteiro acima dele.
 
     - Intervalo contendo o limiar, ou dimensão sem indicador aplicável -> indeterminado.
     - Qualquer resultado diferente de 'concedido' exige revisão humana (LGPD art. 20; política de contestação).
@@ -35,13 +35,14 @@ def avaliar_selo(perfil: Perfil, limiares: dict[str, float] | None) -> Resultado
     if limiares is None:
         return ResultadoSelo(Situacao.SEM_LIMIARES, False, ("limiares ainda não fixados pelo conselho metodológico",))
 
-    faltando = [d for d in DIMENSOES if d not in limiares]
+    faltando = [d for d in DIMENSOES_SELO_OBRIGATORIAS if d not in limiares]
     if faltando:
         raise ValueError(f"limiar ausente para: {', '.join(faltando)}")
 
     abaixo: list[str] = []
     incertas: list[str] = []
-    for d in DIMENSOES:
+    avaliadas = [d for d in DIMENSOES if d in limiares]
+    for d in avaliadas:
         r = perfil.dimensoes[d]
         tau = limiares[d]
         if r.indeterminada:

@@ -26,7 +26,7 @@ Dados sobre votações, emendas, cota parlamentar e prestação de contas são p
 - **Reprodutibilidade:** cálculo determinístico; qualquer perfil passado pode ser recalculado a partir de dados, código e versão metodológica registrados.
 - **IA confinada:** modelos de linguagem atuam apenas na extração de documentos, com modelo, prompt e saída registrados; nunca decidem resultado. Ver [ADR-0002](especificacoes/adr/0002-ia-confinada-e-reprodutibilidade.md).
 - **Neutralidade verificável:** cada publicação é precedida de auditoria de neutralidade publicada. Ver [metodologia](especificacoes/metodologia-perfil.md).
-- **Governança independente:** decisões metodológicas cabem a um conselho plural, com regras de impedimento. Ver [GOVERNANCE.md](GOVERNANCE.md).
+- **Governança independente:** decisões metodológicas cabem a um conselho plural, com regras de impedimento. Ver [governança](GOVERNANCE.md).
 
 ## Estrutura
 
@@ -44,6 +44,9 @@ Dados sobre votações, emendas, cota parlamentar e prestação de contas são p
 │   ├── roadmap.md
 │   └── adr/                 ← registros de decisão de arquitetura
 ├── skills/                  ← skills com manifesto padronizado (skill.yaml)
+├── agentes/                 ← squad de agentes (squad.yaml) que opera a plataforma
+├── paginas/                 ← páginas para o público do site
+├── identidade/              ← marca, selo, fontes e manual de identidade
 ├── nucleo/                  ← pacote Python de cálculo do perfil e do selo
 ├── plataforma/              ← aplicação web (a construir)
 ├── site/                    ← publicação em bemcomum.app (gerada; não editar à mão)

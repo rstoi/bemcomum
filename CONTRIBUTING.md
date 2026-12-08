@@ -9,7 +9,7 @@
 
 1. Abra uma issue descrevendo o problema ou a proposta.
 2. Faça fork e crie um branch.
-3. Assine cada commit com `git commit -s` (Developer Certificate of Origin, <https://developercertificate.org/>). Ao assinar, você declara ter o direito de contribuir e aceita as licenças de [LICENSING.md](LICENSING.md).
+3. Assine cada commit com `git commit -s` (Developer Certificate of Origin, <https://developercertificate.org/>). Ao assinar, você declara ter o direito de contribuir e aceita as [licenças do projeto](LICENSING.md).
 4. Abra um Pull Request indicando o tipo de mudança (ver tabela em GOVERNANCE.md).
 
 ## Requisitos por tipo de PR

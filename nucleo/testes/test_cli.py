@@ -14,7 +14,7 @@ def test_cli_perfil(capsys):
     ])
     saida = json.loads(capsys.readouterr().out)
     assert saida["versao_metodologica"] == "2026.12-proposta"
-    assert set(saida["dimensoes"]) == {"D1", "D2", "D3"}
+    assert set(saida["dimensoes"]) == {"D1", "D2", "D3", "D4"}
     assert saida["selo"]["situacao"] in {"concedido", "nao_concedido", "indeterminado"}
 
 

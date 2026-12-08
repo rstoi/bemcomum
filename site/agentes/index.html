@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squad de agentes · Inteligência para o Bem Comum</title>
+<meta name="description" content="A plataforma é operada por 18 agentes e um orquestrador, cobrindo todas as funções. Agentes coletam, extraem, calculam, preparam, comunicam e vigiam; pessoas decidem resultados desfavoráveis, metodolo">
+<link rel="canonical" href="https://bemcomum.app/agentes/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Inteligência para o Bem Comum">
+<meta property="og:title" content="Squad de agentes">
+<meta property="og:description" content="A plataforma é operada por 18 agentes e um orquestrador, cobrindo todas as funções. Agentes coletam, extraem, calculam, preparam, comunicam e vigiam; pessoas decidem resultados desfavoráveis, metodolo">
+<meta property="og:url" content="https://bemcomum.app/agentes/">
+<meta name="theme-color" content="#0B7A75">
+<meta property="og:image" content="https://bemcomum.app/identidade/compartilhamento.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fontes/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../identidade/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="barra">
+<a class="marca" href="../index.html" aria-label="Bem Comum, página inicial"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="17" fill="#0B7A75"/><circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity=".85"/><path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity=".9"/><path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav class="nav-desktop" aria-label="Principal"><a href="../index.html">Início</a><a href="../como-funciona.html">Como funciona</a><a href="../ia-transparente.html">IA transparente</a><a href="../eleitores.html">Eleitores</a><a href="../parlamentares.html">Parlamentares</a><a href="../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../documentos.html">Documentos</a></nav>
+<details class="nav-movel"><summary aria-label="Abrir menu">Menu</summary><nav aria-label="Principal"><a href="../index.html">Início</a><a href="../como-funciona.html">Como funciona</a><a href="../ia-transparente.html">IA transparente</a><a href="../eleitores.html">Eleitores</a><a href="../parlamentares.html">Parlamentares</a><a href="../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../documentos.html">Documentos</a></nav></details>
+</div></header>
+<div class="status" role="note"><p><strong>Em construção:</strong> ainda não há perfis nem selos publicados. Primeiro ciclo público previsto para o fim de 2027. <a href="../especificacoes/roadmap.html">Ver cronograma</a></p></div>
+<main id="conteudo">
+<p class="trilha"><a href="../index.html">Início</a> › <a href="../documentos.html">Documentos</a> › Squad de agentes</p><div class="texto-largo">
+<h1 id="squad-de-agentes">Squad de agentes</h1>
+<p>A plataforma é operada por 18 agentes e um orquestrador, cobrindo todas as funções. Agentes coletam, extraem, calculam, preparam, comunicam e vigiam; pessoas decidem resultados desfavoráveis, metodologia e publicações. A definição completa, com nível de autonomia, gatilho, métrica e limites de cada agente, está em <a href="https://github.com/rstoi/bemcomum/blob/main/agentes/squad.yaml"><code>squad.yaml</code></a>.</p>
+<nav class="sumario" aria-label="Nesta página"><strong>Nesta página</strong><ul><li><a href="#agentes-por-funcao">Agentes por função</a></li><li><a href="#niveis-de-autonomia">Níveis de autonomia</a></li><li><a href="#como-a-transparencia-no-uso-de-ia-e-apurada">Como a transparência no uso de IA é apurada</a></li><li><a href="#salvaguardas-comuns-a-todos-os-agentes">Salvaguardas comuns a todos os agentes</a></li></ul></nav>
+<h2 id="agentes-por-funcao">Agentes por função</h2>
+<div class="tabela"><table>
+<thead>
+<tr>
+<th>Função</th>
+<th>Agentes</th>
+<th>Usa IA</th>
+<th>Nível máximo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-rotulo="Função">Orquestração</td>
+<td data-rotulo="Agentes">0 Orquestrador</td>
+<td data-rotulo="Usa IA">Não</td>
+<td data-rotulo="Nível máximo">N2</td>
+</tr>
+<tr>
+<td data-rotulo="Função">Dados</td>
+<td data-rotulo="Agentes">1 Coletor · 2 Extrator documental · 3 Conciliador</td>
+<td data-rotulo="Usa IA">Só o Extrator, sem ferramentas</td>
+<td data-rotulo="Nível máximo">N2</td>
+</tr>
+<tr>
+<td data-rotulo="Função">Análise</td>
+<td data-rotulo="Agentes">4 Calculador · 5 Auditor de qualidade e neutralidade · 6 Preparador de revisão</td>
+<td data-rotulo="Usa IA">Resumos e dossiês</td>
+<td data-rotulo="Nível máximo">N2</td>
+</tr>
+<tr>
+<td data-rotulo="Função">Transparência no uso de IA</td>
+<td data-rotulo="Agentes">12 Monitor de transparência em IA · 13 Observatório de uso de IA</td>
+<td data-rotulo="Usa IA">Extração e triagem</td>
+<td data-rotulo="Nível máximo">N1</td>
+</tr>
+<tr>
+<td data-rotulo="Função">Relacionamento</td>
+<td data-rotulo="Agentes">7 Relacionamento com aderentes · 8 Atendimento público · 9 Publicador</td>
+<td data-rotulo="Usa IA">Modelos aprovados</td>
+<td data-rotulo="Nível máximo">N3 com token humano</td>
+</tr>
+<tr>
+<td data-rotulo="Função">Conteúdo</td>
+<td data-rotulo="Agentes">14 Editor de linguagem simples</td>
+<td data-rotulo="Usa IA">Sim</td>
+<td data-rotulo="Nível máximo">N1</td>
+</tr>
+<tr>
+<td data-rotulo="Função">Conformidade</td>
+<td data-rotulo="Agentes">10 Guardião de conformidade</td>
+<td data-rotulo="Usa IA">Triagem</td>
+<td data-rotulo="Nível máximo">N1</td>
+</tr>
+<tr>
+<td data-rotulo="Função">Governança e finanças</td>
+<td data-rotulo="Agentes">15 Secretaria do conselho · 16 Transparência financeira</td>
+<td data-rotulo="Usa IA">Rascunhos</td>
+<td data-rotulo="Nível máximo">N1</td>
+</tr>
+<tr>
+<td data-rotulo="Função">Engenharia aberta</td>
+<td data-rotulo="Agentes">11 Engenharia e confiabilidade · 17 Comunidade e contribuições · 18 Avaliador de agentes</td>
+<td data-rotulo="Usa IA">Sim</td>
+<td data-rotulo="Nível máximo">N2</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="niveis-de-autonomia">Níveis de autonomia</h2>
+<div class="tabela"><table>
+<thead>
+<tr>
+<th>Nível</th>
+<th>Pode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-rotulo="Nível">N0</td>
+<td data-rotulo="Pode">Ler fontes e registros</td>
+</tr>
+<tr>
+<td data-rotulo="Nível">N1</td>
+<td data-rotulo="Pode">Produzir rascunho que só vale após aprovação humana</td>
+</tr>
+<tr>
+<td data-rotulo="Nível">N2</td>
+<td data-rotulo="Pode">Executar ação interna reversível: gravar dado versionado, abrir PR, enviar mensagem de modelo aprovado</td>
+</tr>
+<tr>
+<td data-rotulo="Nível">N3</td>
+<td data-rotulo="Pode">Efeito externo: publicar ou alterar selo, somente com token de aprovação humana</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="como-a-transparencia-no-uso-de-ia-e-apurada">Como a transparência no uso de IA é apurada</h2>
+<p>O Monitor de transparência em IA alimenta a dimensão D4 (<a href="../especificacoes/adr/0005-transparencia-no-uso-de-ia.html">ADR-0005</a>):</p>
+<div class="tabela"><table>
+<thead>
+<tr>
+<th>Indicador</th>
+<th>O que o agente faz</th>
+<th>Quem decide descumprimento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-rotulo="Indicador">Política de uso de IA</td>
+<td data-rotulo="O que o agente faz">Verifica existência, atualidade e itens mínimos da política do mandato</td>
+<td data-rotulo="Quem decide descumprimento">Regra automática; revisor em caso de dúvida</td>
+</tr>
+<tr>
+<td data-rotulo="Indicador">Declaração em proposições</td>
+<td data-rotulo="O que o agente faz">Confere se cada PL de autoria tem declaração, inclusive "sem uso de IA"</td>
+<td data-rotulo="Quem decide descumprimento">Regra automática</td>
+</tr>
+<tr>
+<td data-rotulo="Indicador">Consistência com gastos</td>
+<td data-rotulo="O que o agente faz">Cruza despesas da cota com a lista pública de fornecedores de IA e com o registro do mandato</td>
+<td data-rotulo="Quem decide descumprimento">Regra automática; revisor confirma o fornecedor</td>
+</tr>
+<tr>
+<td data-rotulo="Indicador">Rotulagem de conteúdo sintético</td>
+<td data-rotulo="O que o agente faz">Amostra os canais oficiais; detector apenas sinaliza suspeitas</td>
+<td data-rotulo="Quem decide descumprimento"><strong>Somente revisor humano</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Para partidos, o mesmo agente confere a política partidária de IA, a rotulagem na propaganda e as despesas com IA na prestação de contas anual. O Observatório publica estatísticas descritivas, sem nota nem ranking: uso maior ou menor de IA não melhora nem piora o perfil.</p>
+<h2 id="salvaguardas-comuns-a-todos-os-agentes">Salvaguardas comuns a todos os agentes</h2>
+<ul>
+<li>Conta de serviço própria e permissões mínimas por agente.</li>
+<li>Modelo e prompt com versão fixada; troca exige avaliação pelo Avaliador de agentes e aprovação de dois mantenedores.</li>
+<li>Conteúdo externo (páginas, PDFs, mensagens) é tratado como dado, nunca como instrução.</li>
+<li>Log somente-anexa de cada ação, com custo.</li>
+<li>Interrupção imediata por qualquer conselheiro ou mantenedor.</li>
+</ul>
+</div>
+<p class="acoes">Fonte desta página: <a href="https://github.com/rstoi/bemcomum/blob/main/agentes/README.md">agentes/README.md</a> · <a href="https://github.com/rstoi/bemcomum/edit/main/agentes/README.md">Sugerir alteração</a> · <a href="../glossario.html">Glossário</a></p>
+</main>
+<footer><div class="barra">
+<a class="marca" href="../index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="17" fill="#0B7A75"/><circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity=".85"/><path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity=".9"/><path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav aria-label="Rodapé"><a href="../especificacoes/codigo-de-conduta.html">Código de Conduta</a><a href="../especificacoes/metodologia-perfil.html">Metodologia</a><a href="../GOVERNANCE.html">Governança</a><a href="../especificacoes/roadmap.html">Cronograma</a><a href="../perguntas-frequentes.html">Perguntas frequentes</a><a href="../glossario.html">Glossário</a><a href="../agentes/index.html" aria-current="page">Squad de agentes</a><a href="../identidade/index.html">Identidade visual</a><a href="../repositorio.html">Sobre o repositório</a><a href="https://github.com/rstoi/bemcomum">GitHub</a></nav>
+<p>Publicação automática do repositório <a href="https://github.com/rstoi/bemcomum">rstoi/bemcomum</a>. Projeto apartidário, sem financiamento de quem é avaliado. Textos sob CC BY-SA 4.0; código sob MIT.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/rstoi/bemcomum/main/nucleo/esquemas/registro-ia.schema.json",
+  "title": "Registro público de uso de IA do mandato",
+  "description": "Publicado pelo aderente (compromisso 10). Lista vazia de ferramentas = declaração de que não usa IA. Ver ADR-0005.",
+  "type": "object",
+  "required": ["parlamentar_id", "atualizado_em", "politica_url", "ferramentas"],
+  "additionalProperties": false,
+  "properties": {
+    "parlamentar_id": {"type": "string", "minLength": 1},
+    "atualizado_em": {"type": "string", "format": "date"},
+    "politica_url": {"type": "string", "description": "Endereço da política de uso de IA do mandato (compromisso 8)"},
+    "ferramentas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["nome", "fornecedor", "finalidades", "revisao_humana", "inicio"],
+        "additionalProperties": false,
+        "properties": {
+          "nome": {"type": "string"},
+          "fornecedor": {"type": "string"},
+          "cnpj_fornecedor": {"type": "string", "description": "Quando paga com recursos públicos"},
+          "finalidades": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"enum": ["redacao", "pesquisa", "analise_de_dados", "atendimento_ao_cidadao", "traducao", "imagem_e_video", "outra"]}
+          },
+          "dados_envolvidos": {"type": "string", "description": "Tipos de dado tratados; nunca inclui dados pessoais sensíveis sem base legal"},
+          "revisao_humana": {"type": "boolean"},
+          "inicio": {"type": "string", "format": "date"},
+          "fim": {"type": "string", "format": "date"}
+        }
+      }
+    }
+  }
+}

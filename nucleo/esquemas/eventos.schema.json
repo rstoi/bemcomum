@@ -12,7 +12,8 @@
       "enum": [
         "d1_justificativa_prazo", "d1_justificativa_qualidade", "d1_nota_evidencia",
         "d2_emendas_rastreaveis", "d2_ceap_documentada",
-        "d3_agenda", "d3_declaracao_interesses", "d3_identidade_contas", "d3_resposta_pedidos"
+        "d3_agenda", "d3_declaracao_interesses", "d3_identidade_contas", "d3_resposta_pedidos",
+        "d4_politica_ia", "d4_declaracao_proposicoes", "d4_consistencia_gastos", "d4_rotulagem_sintetico"
       ]
     },
     "data": {"type": "string", "format": "date"},
