@@ -1,0 +1,24 @@
+# Especificações
+
+Documentos vivos. Licença CC BY-SA 4.0.
+
+| Documento | Conteúdo |
+|---|---|
+| [Código de Conduta v0.2](codigo-de-conduta.md) | Compromissos do aderente, prazos, verificação |
+| [Metodologia do perfil](metodologia-perfil.md) | Dimensões, indicadores, selo, incerteza, auditoria de neutralidade |
+| [Política de contestação](politica-contestacao.md) | Revisão humana, prazos, linguagem de publicação |
+| [Regulamento de uso do selo](regulamento-uso-selo.md) | Condições de exibição |
+| [RIPD (esboço)](ripd-esboco.md) | Tratamentos, bases legais, riscos |
+| [Roadmap](roadmap.md) | Fases, portões, métricas |
+| [ADRs](adr/) | Decisões registradas |
+
+## ADRs
+
+| Nº | Decisão | Status |
+|---|---|---|
+| [0001](adr/0001-score-procedimental.md) | Perfil mede conduta procedimental | Proposta |
+| [0002](adr/0002-ia-confinada-e-reprodutibilidade.md) | IA confinada; cálculo reprodutível | Proposta |
+| [0003](adr/0003-independencia-financeira.md) | Nenhuma receita de quem é avaliado | Proposta |
+| [0004](adr/0004-licenciamento.md) | Licenças por tipo de conteúdo; marca do selo | Proposta |
+
+Todo o histórico permanece público.

@@ -1,0 +1,50 @@
+{
+  "dep-ficticio-001": {
+    "partido": "PARTIDO-A",
+    "posicao": "governo"
+  },
+  "dep-ficticio-002": {
+    "partido": "PARTIDO-B",
+    "posicao": "oposicao"
+  },
+  "dep-ficticio-003": {
+    "partido": "PARTIDO-A",
+    "posicao": "governo"
+  },
+  "dep-ficticio-004": {
+    "partido": "PARTIDO-B",
+    "posicao": "oposicao"
+  },
+  "dep-ficticio-005": {
+    "partido": "PARTIDO-A",
+    "posicao": "governo"
+  },
+  "dep-ficticio-006": {
+    "partido": "PARTIDO-B",
+    "posicao": "oposicao"
+  },
+  "dep-ficticio-007": {
+    "partido": "PARTIDO-A",
+    "posicao": "governo"
+  },
+  "dep-ficticio-008": {
+    "partido": "PARTIDO-B",
+    "posicao": "oposicao"
+  },
+  "dep-ficticio-009": {
+    "partido": "PARTIDO-A",
+    "posicao": "governo"
+  },
+  "dep-ficticio-010": {
+    "partido": "PARTIDO-B",
+    "posicao": "oposicao"
+  },
+  "dep-ficticio-011": {
+    "partido": "PARTIDO-A",
+    "posicao": "governo"
+  },
+  "dep-ficticio-012": {
+    "partido": "PARTIDO-B",
+    "posicao": "oposicao"
+  }
+}

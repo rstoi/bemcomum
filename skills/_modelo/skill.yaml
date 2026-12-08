@@ -1,0 +1,25 @@
+# Modelo de manifesto. Ver docs/manifesto-skill.md
+nome: nome-da-skill
+versao: 0.1.0
+descricao: Uma frase sobre o que a skill produz.
+camada: coleta            # coleta | extracao | calculo | verificacao
+afeta_perfil: false
+entradas: schemas/entrada.schema.json
+saidas: schemas/saida.schema.json
+fontes:
+  - nome: Fonte oficial
+    url: https://exemplo.gov.br/api
+    frequencia: diaria
+    licenca: dado publico (LAI)
+modelo: null              # ou: {provedor, modelo, versao, prompt: prompts/v1.md, parametros: {temperatura: 0}}
+avaliacao:
+  conjunto: avaliacao/casos.jsonl
+  metrica: concordancia_com_revisor
+  resultado_vigente: null
+  limiar_merge: 0.95
+limitacoes:
+  - Descrever casos conhecidos de erro.
+revisao_humana: Quando ocorre e quem revisa (obrigatorio se afeta_perfil for true).
+responsaveis:
+  - "@mantenedor"
+licenca: MIT

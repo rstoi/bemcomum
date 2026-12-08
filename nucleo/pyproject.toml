@@ -1,0 +1,15 @@
+[project]
+name = "bemcomum-nucleo"
+version = "0.2.0"
+description = "Cálculo reprodutível do perfil de conduta e do selo — Inteligência para o Bem Comum"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+teste = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["testes"]
+pythonpath = ["."]

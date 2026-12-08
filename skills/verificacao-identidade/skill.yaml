@@ -1,0 +1,29 @@
+nome: verificacao-identidade
+versao: 0.2.0
+descricao: Confirma que quem adere e o titular do mandato (ou representante legal do partido), por gov.br nivel ouro ou ICP-Brasil, cruzamento com TSE e prova de cargo.
+camada: verificacao
+afeta_perfil: true        # alimenta d3_identidade_contas
+entradas: schemas/entrada.schema.json   # autenticacao gov.br/ICP, CPF (cifrado), identificador parlamentar
+saidas: schemas/saida.schema.json       # status, nivel, fontes consultadas, data
+fontes:
+  - nome: Login gov.br (nivel da conta)
+    url: https://www.gov.br/governodigital/pt-br/conta-gov-br
+    frequencia: na adesao e anual
+    licenca: servico publico
+  - nome: API de Dados Abertos da Camara (deputados em exercicio)
+    url: https://dadosabertos.camara.leg.br/
+    frequencia: na adesao e anual
+    licenca: dado publico
+modelo: null
+avaliacao:
+  conjunto: avaliacao/casos.jsonl
+  metrica: verificacoes_corretas
+  resultado_vigente: null
+  limiar_merge: 1.0
+limitacoes:
+  - Partidos exigem conferencia documental de estatuto e ato de nomeacao.
+revisao_humana: Qualquer divergencia bloqueia a adesao ate conferencia manual.
+responsaveis:
+  - "@rstoi"
+licenca: MIT
+# Log publico: registra data, nivel e fontes consultadas. CPF, numero de certificado e payloads nunca sao publicados.

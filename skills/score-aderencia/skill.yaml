@@ -1,0 +1,24 @@
+nome: score-aderencia
+versao: 0.2.0
+descricao: Calcula o perfil de conduta (D1, D2, D3) com intervalo de incerteza e aplica a regra nao compensatoria do selo.
+camada: calculo
+afeta_perfil: true
+entradas: ../../nucleo/esquemas/eventos.schema.json
+saidas: ../../nucleo/esquemas/perfil.schema.json
+fontes:
+  - nome: Saidas das skills de coleta e extracao
+    url: interno
+    frequencia: diaria
+    licenca: CC BY 4.0
+modelo: null
+avaliacao:
+  conjunto: ../../nucleo/testes
+  metrica: testes_deterministicos
+  resultado_vigente: todos passando
+  limiar_merge: 1.0
+limitacoes:
+  - Limiares tau ainda nao calibrados; ate o Portao 3 nenhum selo e concedido.
+revisao_humana: Toda dimensao abaixo do limiar ou indeterminada segue a politica de contestacao.
+responsaveis:
+  - "@rstoi"
+licenca: MIT

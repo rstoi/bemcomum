@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metodologia do perfil de conduta e do selo · Inteligência para o Bem Comum</title>
+<meta name="description" content="Versão metodológica: 2026.12-proposta · Status: proposta para o conselho metodológico.">
+<link rel="canonical" href="https://bemcomum.app/especificacoes/metodologia-perfil">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header><div class="barra"><a class="marca" href="../index.html">Inteligência para o Bem Comum</a>
+<nav><a href="../index.html">Início</a> <a href="../especificacoes/codigo-de-conduta.html">Código de Conduta</a> <a href="../especificacoes/metodologia-perfil.html" aria-current="page">Metodologia</a> <a href="../GOVERNANCE.html">Governança</a> <a href="../especificacoes/roadmap.html">Roadmap</a> <a href="../especificacoes/index.html">Especificações</a> <a href="https://github.com/rstoi/bemcomum">GitHub</a></nav></div></header>
+<main>
+<h1 id="metodologia-do-perfil-de-conduta-e-do-selo">Metodologia do perfil de conduta e do selo</h1>
+<p><strong>Versão metodológica:</strong> <code>2026.12-proposta</code> · Status: proposta para o conselho metodológico.</p>
+<p>Estrutura segundo o <em>Handbook on Constructing Composite Indicators</em> (OCDE/JRC, 2008): quadro teórico → seleção de indicadores → tratamento de dados ausentes → normalização → ponderação e agregação → incerteza e sensibilidade → publicação com decomposição.</p>
+<h2 id="1-conceito-medido">1. Conceito medido</h2>
+<p><strong>Conduta procedimental de prestação de contas:</strong> o grau em que um representante torna verificáveis seus atos (votos, proposições, uso de recursos) e responde por eles. Não se mede o conteúdo ou o mérito desses atos.</p>
+<h2 id="2-dimensoes-e-indicadores">2. Dimensões e indicadores</h2>
+<table>
+<thead>
+<tr>
+<th>Dimensão</th>
+<th>Indicador</th>
+<th>Numerador</th>
+<th>Denominador</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1 Transparência ativa</td>
+<td><code>d1_justificativa_prazo</code></td>
+<td>Votações nominais com justificativa publicada em ≤ 7 dias</td>
+<td>Votações nominais em plenário com presença do parlamentar</td>
+<td>API Câmara (<code>/votacoes</code>, <code>/votacoes/{id}/votos</code>) + registro do aderente</td>
+</tr>
+<tr>
+<td>D1</td>
+<td><code>d1_justificativa_qualidade</code></td>
+<td>Justificativas da amostra aprovadas na rubrica</td>
+<td>Justificativas sorteadas</td>
+<td>Revisão humana</td>
+</tr>
+<tr>
+<td>D1</td>
+<td><code>d1_nota_evidencia</code></td>
+<td>PLs de autoria com nota de evidência completa</td>
+<td>PLs de autoria apresentados</td>
+<td>API Câmara (<code>/proposicoes</code>) + registro do aderente</td>
+</tr>
+<tr>
+<td>D2 Rastreabilidade</td>
+<td><code>d2_emendas_rastreaveis</code></td>
+<td>Emendas com objeto, beneficiário, valor, plano de trabalho e identificador em ≤ 30 dias</td>
+<td>Emendas individuais indicadas</td>
+<td>Portal da Transparência, Transferegov</td>
+</tr>
+<tr>
+<td>D2</td>
+<td><code>d2_ceap_documentada</code></td>
+<td>Despesas CEAP com documento fiscal válido</td>
+<td>Despesas CEAP</td>
+<td>API Câmara (<code>/deputados/{id}/despesas</code>)</td>
+</tr>
+<tr>
+<td>D3 Integridade</td>
+<td><code>d3_agenda</code></td>
+<td>Semanas com agenda publicada</td>
+<td>Semanas de sessão legislativa</td>
+<td>Registro do aderente</td>
+</tr>
+<tr>
+<td>D3</td>
+<td><code>d3_declaracao_interesses</code></td>
+<td>1 se declaração anual vigente</td>
+<td>1</td>
+<td>Registro do aderente</td>
+</tr>
+<tr>
+<td>D3</td>
+<td><code>d3_identidade_contas</code></td>
+<td>1 se identidade verificada e contas TSE regulares</td>
+<td>1</td>
+<td>gov.br/ICP-Brasil; TSE</td>
+</tr>
+<tr>
+<td>D3</td>
+<td><code>d3_resposta_pedidos</code></td>
+<td>Pedidos respondidos em ≤ 15 dias úteis</td>
+<td>Pedidos enviados</td>
+<td>Registro da plataforma</td>
+</tr>
+</tbody>
+</table>
+<p>Todo indicador é uma <strong>proporção de eventos elegíveis</strong> em [0, 1], com numerador e denominador publicados. Não há normalização adicional.</p>
+<h2 id="3-dados-ausentes">3. Dados ausentes</h2>
+<ul>
+<li>Denominador zero (nenhum evento elegível) → indicador <strong>não aplicável</strong>, excluído da média da dimensão.</li>
+<li>Dimensão sem nenhum indicador aplicável → dimensão <strong>indeterminada</strong>.</li>
+<li>Nunca se imputa valor.</li>
+</ul>
+<h2 id="4-agregacao">4. Agregação</h2>
+<ul>
+<li>Janela móvel de 12 meses. Dados atualizados diariamente; perfil publicado mensalmente.</li>
+<li>Dimensão = média simples dos indicadores aplicáveis (pesos iguais). Pesos alternativos só após análise de sensibilidade aprovada em ADR.</li>
+<li><strong>Selo (regra não compensatória):</strong></li>
+</ul>
+<pre><code>Selo_i = 1  se  D1_i ≥ τ1  e  D2_i ≥ τ2  e  D3_i ≥ τ3
+</code></pre>
+<h2 id="5-incerteza">5. Incerteza</h2>
+<ul>
+<li>Cada dimensão é publicada com intervalo de 90% por <em>bootstrap</em> sobre os eventos elegíveis (2.000 reamostragens, semente fixa registrada).</li>
+<li>Se o intervalo de alguma dimensão contém o limiar, o resultado é <strong>indeterminado</strong> e segue para revisão humana.</li>
+</ul>
+<h2 id="6-auditoria-de-neutralidade-pre-publicacao-obrigatoria">6. Auditoria de neutralidade (pré-publicação obrigatória)</h2>
+<p>Para cada dimensão: média por partido e por posição governo/oposição, diferença máxima entre grupos e correlação com o número de eventos elegíveis. O relatório é publicado com cada ciclo. Diferenças acima de 0,15 entre grupos com n ≥ 5 obrigam exame do conselho, que decide e registra em ata se o indicador favorece estruturalmente algum grupo.</p>
+<h2 id="7-defesa-contra-manipulacao">7. Defesa contra manipulação</h2>
+<ul>
+<li>Rubrica pública de qualidade das justificativas: (a) identifica a matéria votada; (b) expõe razão específica ao voto; (c) cita ao menos uma fonte verificável.</li>
+<li>Amostra aleatória mensal de 10% das justificativas e emendas (mínimo 5 por aderente) para revisão humana dupla-cega. A regra de sorteio e a semente são publicadas após o sorteio.</li>
+<li>Informação publicada pelo aderente divergente da fonte oficial anula o evento e gera pedido de esclarecimento.</li>
+</ul>
+<h2 id="8-partidos">8. Partidos</h2>
+<p>Instrumento separado (a especificar em ADR): prestação de contas anual partidária, critérios publicados de distribuição de recursos entre candidaturas e proporção da bancada com selo.</p>
+<h2 id="9-reprodutibilidade">9. Reprodutibilidade</h2>
+<p>Cada perfil publicado registra: versão metodológica, commit do código, hash de cada evidência, data de corte e semente do bootstrap. A implementação de referência está em <a href="../nucleo/index.html"><code>nucleo/</code></a>.</p>
+</main>
+<footer><div class="barra">
+<p>Publicação automática do repositório <a href="https://github.com/rstoi/bemcomum">rstoi/bemcomum</a> · <a href="https://github.com/rstoi/bemcomum/blob/main/especificacoes/metodologia-perfil.md">ver esta página no GitHub</a>.
+Projeto apartidário. Conteúdo sob CC BY-SA 4.0; código sob MIT (<a href="../LICENSING.html">licenciamento</a>).</p>
+</div></footer>
+</body>
+</html>

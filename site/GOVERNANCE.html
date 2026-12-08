@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governança · Inteligência para o Bem Comum</title>
+<meta name="description" content="Este documento define quem decide o quê. Vale de forma transitória até a constituição da entidade jurídica (Fase 0 do roadmap); depois, é incorporado ao estatuto.">
+<link rel="canonical" href="https://bemcomum.app/GOVERNANCE">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><div class="barra"><a class="marca" href="index.html">Inteligência para o Bem Comum</a>
+<nav><a href="index.html">Início</a> <a href="especificacoes/codigo-de-conduta.html">Código de Conduta</a> <a href="especificacoes/metodologia-perfil.html">Metodologia</a> <a href="GOVERNANCE.html" aria-current="page">Governança</a> <a href="especificacoes/roadmap.html">Roadmap</a> <a href="especificacoes/index.html">Especificações</a> <a href="https://github.com/rstoi/bemcomum">GitHub</a></nav></div></header>
+<main>
+<h1 id="governanca">Governança</h1>
+<p>Este documento define quem decide o quê. Vale de forma transitória até a constituição da entidade jurídica (Fase 0 do <a href="especificacoes/roadmap.html">roadmap</a>); depois, é incorporado ao estatuto.</p>
+<h2 id="orgaos">Órgãos</h2>
+<table>
+<thead>
+<tr>
+<th>Órgão</th>
+<th>Composição</th>
+<th>Decide</th>
+<th>Transparência</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Assembleia da entidade</td>
+<td>Associados</td>
+<td>Estatuto, orçamento, eleição do conselho metodológico, política de financiamento (ADR-0003)</td>
+<td>Atas públicas</td>
+</tr>
+<tr>
+<td>Conselho metodológico</td>
+<td>5 a 7 membros: ciência política, estatística, direito público/eleitoral, jornalismo de dados, controle externo; mandatos de 2 anos, escalonados</td>
+<td>Indicadores, limiares, versões metodológicas, ADRs de metodologia, resultado da auditoria de neutralidade</td>
+<td>Atas e votos nominais publicados</td>
+</tr>
+<tr>
+<td>Comitê recursal</td>
+<td>3 membros, nenhum do conselho metodológico</td>
+<td>Contestações de perfis e de decisões de não renovação</td>
+<td>Decisões publicadas com fundamentação</td>
+</tr>
+<tr>
+<td>Mantenedores técnicos</td>
+<td>Definidos em <code>CODEOWNERS</code></td>
+<td>Revisão e merge de código que não altera metodologia</td>
+<td>Histórico do Git</td>
+</tr>
+</tbody>
+</table>
+<h2 id="impedimentos">Impedimentos</h2>
+<p>Não podem integrar o conselho metodológico nem o comitê recursal:</p>
+<ul>
+<li>filiados a partido político, candidatos e ocupantes de mandato eletivo;</li>
+<li>servidores comissionados de gabinete parlamentar ou de liderança partidária;</li>
+<li>quem esteve em qualquer das situações acima nos 2 anos anteriores.</li>
+</ul>
+<p>Todos os membros e mantenedores publicam declaração de interesses, atualizada anualmente. O fundador não integra o conselho metodológico.</p>
+<h2 id="tipos-de-mudanca-e-quem-aprova">Tipos de mudança e quem aprova</h2>
+<table>
+<thead>
+<tr>
+<th>Mudança</th>
+<th>Exemplo</th>
+<th>Aprovação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Correção de código sem efeito em resultado</td>
+<td>Refatoração, testes, documentação</td>
+<td>1 mantenedor</td>
+</tr>
+<tr>
+<td>Mudança em coleta ou extração</td>
+<td>Nova fonte, novo prompt, nova versão de modelo</td>
+<td>2 mantenedores + avaliação no conjunto de teste da skill</td>
+</tr>
+<tr>
+<td>Mudança metodológica</td>
+<td>Indicador, peso, limiar, rubrica</td>
+<td>Conselho metodológico, por maioria, com ADR; nova versão metodológica</td>
+</tr>
+<tr>
+<td>Mudança no Código de Conduta</td>
+<td>Compromisso novo ou alterado</td>
+<td>Conselho metodológico + consulta pública de 30 dias</td>
+</tr>
+</tbody>
+</table>
+<h2 id="periodo-eleitoral">Período eleitoral</h2>
+<p>Mudanças metodológicas ficam suspensas de 1º de julho do ano eleitoral até a diplomação, salvo correção de erro material, que é publicada com justificativa.</p>
+<h2 id="conflitos">Conflitos</h2>
+<p>Divergências entre mantenedores sobem ao conselho metodológico; divergências sobre resultado individual seguem a <a href="especificacoes/politica-contestacao.html">política de contestação</a>.</p>
+</main>
+<footer><div class="barra">
+<p>Publicação automática do repositório <a href="https://github.com/rstoi/bemcomum">rstoi/bemcomum</a> · <a href="https://github.com/rstoi/bemcomum/blob/main/GOVERNANCE.md">ver esta página no GitHub</a>.
+Projeto apartidário. Conteúdo sob CC BY-SA 4.0; código sob MIT (<a href="LICENSING.html">licenciamento</a>).</p>
+</div></footer>
+</body>
+</html>
