@@ -24,7 +24,7 @@ O público adota as ondas tecnológicas (processadores, software, internet, rede
 | Alternativa | Ganho | Custo |
 |---|---|---|
 | Ranking de partidos por tecnologia | Comunicação simples | Risco de parcialidade percebida; incentivo a disputa de imagem |
-| Índice ponderado pela adoção do público (escolhido) | Cobra primeiro o que a maioria já faz | Exige atualização anual dos pesos |
+| Índice ponderado pela adoção do público (escolhido) | Reconhece primeiro quem acompanha o que a maioria já faz | Exige atualização anual dos pesos |
 | Medir só mandatos aderentes | Escopo menor | Perde a referência comparativa de partidos e órgãos |
 
 ## Consequências

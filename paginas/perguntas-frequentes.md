@@ -6,7 +6,7 @@ Não. O selo mede se o parlamentar torna seus atos verificáveis. Pessoas com po
 
 ## Quem decide as regras?
 
-Um conselho metodológico independente, com especialistas em ciência política, estatística, direito, jornalismo de dados e controle externo. Filiados a partido, candidatos e assessores parlamentares não podem participar. [Governança](../GOVERNANCE.md).
+Um conselho metodológico independente, com especialistas em ciência política, estatística, direito, jornalismo de dados e auditoria governamental. Filiados a partido, candidatos e assessores parlamentares não podem participar. [Governança](../GOVERNANCE.md).
 
 ## A inteligência artificial decide quem recebe o selo?
 

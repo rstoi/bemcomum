@@ -11,7 +11,7 @@ O selo informa se um parlamentar torna seus atos verificáveis. Ele não diz se 
 ## O que o selo não significa
 
 - **Não é aprovação das ideias ou dos votos.** Duas pessoas com posições opostas podem ter o selo.
-- **Não é atestado de honestidade.** A plataforma confere transparência, e investigação de irregularidades cabe aos órgãos de controle.
+- **Não é atestado de honestidade.** A plataforma confere transparência, e investigação de irregularidades cabe aos órgãos competentes.
 - **Ausência de selo não é acusação.** Muitos parlamentares simplesmente não aderiram. O perfil diz se a pessoa aderiu ou não.
 
 ## Como conferir um resultado

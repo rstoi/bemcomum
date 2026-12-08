@@ -1,8 +1,8 @@
 <section class="hero" markdown="1">
 
-# Saiba se seu representante cumpre o que promete em transparência
+# Transparência que gera confiança entre eleitor e representante
 
-Inteligência para o Bem Comum é uma plataforma pública, apartidária e de código aberto. Parlamentares e partidos assumem, por vontade própria, compromissos de transparência que qualquer pessoa pode conferir em fontes oficiais. A plataforma verifica se esses compromissos são cumpridos e mostra a prova de cada resultado.
+Inteligência para o Bem Comum é uma plataforma pública, apartidária e de código aberto. Parlamentares e partidos assumem, por vontade própria, compromissos de transparência que qualquer pessoa pode conferir em fontes oficiais. O resultado é informação confiável para o eleitor, reconhecimento público para quem cumpre e um debate com base comum.
 
 <p class="botoes"><a href="como-funciona.md">Entenda como funciona</a><a href="eleitores.md">Guia para eleitores</a></p>
 
@@ -46,6 +46,16 @@ O projeto aceita contribuições de código, dados e metodologia, com revisão p
 
 </div>
 
+## Resultados e benefícios
+
+| Para quem | O que ganha |
+| --- | --- |
+| Eleitor | Informação confiável em segundos, no celular, com a fonte original junto |
+| Mandato | Reconhecimento público verificável, gabinete mais eficiente e registro para responder a informações falsas |
+| País | Debate com base comum, gasto público mais bem comunicado e código aberto reutilizável |
+
+[Conheça as cinco ondas de tecnologia que sustentam a proposta](cinco-ondas.md).
+
 ## Em uma frase: o que a plataforma mede
 
 Se o parlamentar **torna verificáveis** seus votos, suas emendas e o uso de recursos — sem julgar se as decisões foram boas ou ruins. [Entenda como funciona](como-funciona.md).
@@ -60,4 +70,4 @@ Se o parlamentar **torna verificáveis** seus votos, suas emendas e o uso de rec
 
 ## Novo: transparência no uso de IA
 
-A plataforma também verifica se parlamentares e partidos declaram e rotulam o uso de inteligência artificial em projetos de lei, gastos e conteúdo. Declarar que não usou cumpre o compromisso. [Entenda a IA transparente](ia-transparente.md).
+A plataforma também reconhece parlamentares e partidos que declaram e rotulam o uso de inteligência artificial em projetos de lei, gastos e conteúdo. Declarar que não usou cumpre o compromisso. [Entenda a IA transparente](ia-transparente.md).

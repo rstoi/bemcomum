@@ -1,6 +1,6 @@
 # Squad de agentes
 
-A plataforma é operada por 19 agentes e um orquestrador, cobrindo todas as funções. Agentes coletam, extraem, calculam, preparam, comunicam e vigiam; pessoas decidem resultados desfavoráveis, metodologia e publicações. A definição completa, com nível de autonomia, gatilho, métrica e limites de cada agente, está em [`squad.yaml`](squad.yaml).
+A plataforma é operada por 19 agentes e um orquestrador, cobrindo todas as funções. Agentes coletam, extraem, calculam, preparam, comunicam e acompanham a qualidade; pessoas decidem resultados desfavoráveis, metodologia e publicações. A definição completa, com nível de autonomia, gatilho, métrica e limites de cada agente, está em [`squad.yaml`](squad.yaml).
 
 ## Agentes por função
 

@@ -24,7 +24,7 @@ Os compromissos 8 a 10 medem a transparência no uso de IA, sem pontuar a quanti
 - **Aviso prévio.** Antes de publicar qualquer resultado desfavorável, a plataforma envia as evidências e abre prazo de 15 dias úteis para manifestação.
 - **Revisão humana e recurso.** Uma pessoa revisa o caso; se discordar, você recorre a um comitê independente.
 - **Linguagem factual.** Publicações trazem apenas números e fontes, sem adjetivos nem juízo de intenção.
-- **Saída sem punição.** Se deixar o programa, registra-se apenas a data da saída.
+- **Saída livre, a qualquer momento.** Se deixar o programa, registra-se apenas a data da saída.
 - **Proteção de dados.** CPF e dados de verificação nunca são publicados.
 
 Detalhes: [política de contestação](../especificacoes/politica-contestacao.md) · [relatório de proteção de dados](../especificacoes/ripd-esboco.md).
