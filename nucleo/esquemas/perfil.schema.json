@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/rstoi/bemcomum/main/nucleo/esquemas/perfil.schema.json",
+  "title": "Perfil de conduta",
+  "type": "object",
+  "required": ["parlamentar_id", "data_corte", "janela_inicio", "versao_metodologica", "semente", "n_bootstrap", "hash_entrada", "dimensoes"],
+  "properties": {
+    "parlamentar_id": {"type": "string"},
+    "data_corte": {"type": "string", "format": "date"},
+    "janela_inicio": {"type": "string", "format": "date"},
+    "versao_metodologica": {"type": "string"},
+    "semente": {"type": "integer"},
+    "n_bootstrap": {"type": "integer", "minimum": 1},
+    "hash_entrada": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "dimensoes": {
+      "type": "object",
+      "required": ["D1", "D2", "D3"],
+      "additionalProperties": {"$ref": "#/$defs/dimensao"}
+    },
+    "selo": {
+      "type": "object",
+      "required": ["situacao", "revisao_humana", "motivos"],
+      "properties": {
+        "situacao": {"enum": ["concedido", "nao_concedido", "indeterminado", "sem_limiares"]},
+        "revisao_humana": {"type": "boolean"},
+        "motivos": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "metadados": {"type": "object"}
+  },
+  "$defs": {
+    "dimensao": {
+      "type": "object",
+      "required": ["valor", "ic90", "indeterminada", "indicadores"],
+      "properties": {
+        "valor": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "ic90": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": ["number", "null"]}},
+        "indeterminada": {"type": "boolean"},
+        "indicadores": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["indicador", "cumpridos", "elegiveis", "valor"],
+            "properties": {
+              "indicador": {"type": "string"},
+              "cumpridos": {"type": "integer", "minimum": 0},
+              "elegiveis": {"type": "integer", "minimum": 0},
+              "valor": {"type": ["number", "null"]}
+            }
+          }
+        }
+      }
+    }
+  }
+}

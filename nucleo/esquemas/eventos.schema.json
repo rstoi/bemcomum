@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/rstoi/bemcomum/main/nucleo/esquemas/eventos.schema.json",
+  "title": "Evento elegível",
+  "description": "Uma linha do arquivo JSONL de eventos. Ver especificacoes/metodologia-perfil.md, seção 2.",
+  "type": "object",
+  "required": ["parlamentar_id", "indicador", "data", "cumprido", "referencia"],
+  "additionalProperties": false,
+  "properties": {
+    "parlamentar_id": {"type": "string", "minLength": 1},
+    "indicador": {
+      "enum": [
+        "d1_justificativa_prazo", "d1_justificativa_qualidade", "d1_nota_evidencia",
+        "d2_emendas_rastreaveis", "d2_ceap_documentada",
+        "d3_agenda", "d3_declaracao_interesses", "d3_identidade_contas", "d3_resposta_pedidos"
+      ]
+    },
+    "data": {"type": "string", "format": "date"},
+    "cumprido": {"type": "boolean"},
+    "referencia": {"type": "string", "minLength": 1},
+    "evidencias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fonte", "url", "coletado_em", "sha256"],
+        "additionalProperties": false,
+        "properties": {
+          "fonte": {"type": "string"},
+          "url": {"type": "string"},
+          "coletado_em": {"type": "string", "format": "date-time"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        }
+      }
+    }
+  }
+}

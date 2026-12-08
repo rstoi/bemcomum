@@ -1,0 +1,24 @@
+nome: integracao-tse
+versao: 0.2.0
+descricao: Coleta e normaliza candidaturas, resultados e prestacoes de contas do Portal de Dados Abertos do TSE, com proveniencia.
+camada: coleta
+afeta_perfil: true        # alimenta d3_identidade_contas
+entradas: schemas/entrada.schema.json   # ano da eleicao, cargo, UF, identificadores
+saidas: schemas/saida.schema.json       # registros normalizados + url, data de coleta, sha256
+fontes:
+  - nome: Portal de Dados Abertos do TSE
+    url: https://dadosabertos.tse.jus.br/
+    frequencia: semanal
+    licenca: dado publico
+modelo: null
+avaliacao:
+  conjunto: avaliacao/casos.jsonl
+  metrica: registros_conferidos_com_fonte
+  resultado_vigente: null
+  limiar_merge: 1.0
+limitacoes:
+  - Situacao de prestacao de contas pode mudar apos julgamento; a skill registra a data da situacao.
+revisao_humana: Toda situacao irregular que afete d3 e conferida por revisor antes de compor perfil desfavoravel.
+responsaveis:
+  - "@rstoi"
+licenca: MIT
