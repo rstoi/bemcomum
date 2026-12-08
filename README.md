@@ -46,12 +46,25 @@ Dados sobre votações, emendas, cota parlamentar e prestação de contas são p
 ├── skills/                  ← skills com manifesto padronizado (skill.yaml)
 ├── nucleo/                  ← pacote Python de cálculo do perfil e do selo
 ├── plataforma/              ← aplicação web (a construir)
+├── site/                    ← publicação em bemcomum.app (gerada; não editar à mão)
+├── scripts/gerar_site.py    ← gera site/ a partir do Markdown
+├── wrangler.jsonc           ← configuração do Worker na Cloudflare
 └── docs/
 ```
 
 ## Estado atual
 
 Fase 0 (Fundação), conforme [roadmap](especificacoes/roadmap.md). Nenhum perfil ou selo é publicado antes do Portão 3 (auditoria de neutralidade).
+
+## Site
+
+O site [bemcomum.app](https://bemcomum.app) é a publicação deste repositório. Cada arquivo `.md` vira uma página em `site/`, gerada por `scripts/gerar_site.py`. A Cloudflare (Workers Builds) publica o branch `main` a cada merge, conforme `wrangler.jsonc`; pull requests ganham uma prévia. O workflow `site` impede merge com `site/` desatualizado.
+
+```bash
+pip install markdown
+python3 scripts/gerar_site.py          # regenera site/ após editar qualquer .md
+python3 scripts/gerar_site.py --checar # confere sincronia
+```
 
 ## Rodar o núcleo
 

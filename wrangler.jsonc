@@ -1,0 +1,22 @@
+{
+  // Worker de publicação do repositório em https://bemcomum.app
+  // Conteúdo: pasta site/, gerada por scripts/gerar_site.py a partir do Markdown do repositório.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bemcomum",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  // Domínios próprios: o deploy do branch main cria o DNS e o certificado.
+  "routes": [
+    { "pattern": "bemcomum.app", "custom_domain": true },
+    { "pattern": "www.bemcomum.app", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  // Prévias por branch e pull request (Worker Previews), sem rotas de produção.
+  "preview_urls": true,
+  "previews": {},
+  "observability": { "enabled": true }
+}
