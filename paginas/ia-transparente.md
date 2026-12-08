@@ -34,6 +34,6 @@ O observatório não dá nota nem cria ranking.
 
 ## Como a própria plataforma usa IA
 
-A plataforma segue a regra que cobra: 18 agentes e um orquestrador apoiam coleta, leitura de documentos, preparação de revisões, atendimento e manutenção, sob limites públicos. A IA nunca decide resultado: o cálculo segue regras fixas e casos desfavoráveis são decididos por pessoas. [Conheça o squad de agentes](../agentes/README.md).
+A plataforma segue a regra que cobra: 19 agentes e um orquestrador apoiam coleta, leitura de documentos, preparação de revisões, atendimento e manutenção, sob limites públicos. A IA nunca decide resultado: o cálculo segue regras fixas e casos desfavoráveis são decididos por pessoas. [Conheça o squad de agentes](../agentes/README.md).
 
 Detalhes: [registro de decisão sobre IA (ADR-0005)](../especificacoes/adr/0005-transparencia-no-uso-de-ia.md) · [metodologia](../especificacoes/metodologia-perfil.md) · [formato do registro de IA](../nucleo/esquemas/registro-ia.schema.json).

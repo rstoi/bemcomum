@@ -1,11 +1,12 @@
 # Squad de agentes
 
-A plataforma é operada por 18 agentes e um orquestrador, cobrindo todas as funções. Agentes coletam, extraem, calculam, preparam, comunicam e vigiam; pessoas decidem resultados desfavoráveis, metodologia e publicações. A definição completa, com nível de autonomia, gatilho, métrica e limites de cada agente, está em [`squad.yaml`](squad.yaml).
+A plataforma é operada por 19 agentes e um orquestrador, cobrindo todas as funções. Agentes coletam, extraem, calculam, preparam, comunicam e vigiam; pessoas decidem resultados desfavoráveis, metodologia e publicações. A definição completa, com nível de autonomia, gatilho, métrica e limites de cada agente, está em [`squad.yaml`](squad.yaml).
 
 ## Agentes por função
 
 | Função | Agentes | Usa IA | Nível máximo |
 | --- | --- | --- | --- |
+| Direção | 19 Desenvolvimento organizacional (ADO) | Sim | N2, com portões humanos ([ADR-0008](../especificacoes/adr/0008-modo-fundador-e-agente-de-desenvolvimento.md)) |
 | Orquestração | 0 Orquestrador | Não | N2 |
 | Dados | 1 Coletor · 2 Extrator documental · 3 Conciliador | Só o Extrator, sem ferramentas | N2 |
 | Análise | 4 Calculador · 5 Auditor de qualidade e neutralidade · 6 Preparador de revisão | Resumos e dossiês | N2 |

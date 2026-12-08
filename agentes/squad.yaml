@@ -3,7 +3,7 @@
 # Níveis: N0 leitura | N1 rascunho (vale só após aprovação humana) | N2 ação interna reversível | N3 efeito externo (exige token humano)
 # Toda ação de agente é registrada em log somente-anexa: agente, versão, modelo, hash do prompt, hash da entrada, saída, custo.
 
-versao: 0.3.0
+versao: 0.4.0
 modelo_padrao:
   provedor: a definir em ADR (versão fixada por agente)
   temperatura: 0
@@ -234,6 +234,30 @@ agentes:
     metrica: agentes com avaliação vigente acima da meta
     meta: 1.0
     nunca: [alterar o agente avaliado, aprovar a própria mudança]
+
+  - id: 19
+    nome: Desenvolvimento organizacional (ADO)
+    camada: direcao
+    missao: >
+      Mantém a coerência entre propósito, proposição de valor, modelo de negócio, métricas, estratégia,
+      tática e operação; roda o PDCA contínuo, semanal, trimestral e anual; cria, desenvolve, promove e
+      aposenta agentes do squad; publica boletim semanal em /evolucao (ADR-0008).
+    usa_llm: true
+    nivel: N2
+    gatilho: horário e por evento; boletim semanal; revisão trimestral de OKRs
+    metrica: boletins publicados no prazo / boletins previstos
+    meta: 1.0
+    classes_de_mudanca:
+      A: merge automático após CI verde e parecer da guarda do propósito
+      B: merge após 48 horas sem objeção registrada
+      C: aprovação explícita de pessoa
+    nunca:
+      - alterar propósito, código de conduta, metodologia, limiares ou pesos
+      - publicar ou alterar avaliação de político, partido ou órgão
+      - gastar ou comprometer recursos financeiros
+      - criar agente N3 ou com acesso a dados pessoais
+      - desligar auditoria, logs, boletim ou monitoramento
+    auditado_por: monitor independente (alarme se o boletim não sair)
 
 portoes_humanos:
   - Revisores: casos desfavoráveis, indeterminados, amostra aleatória, suspeitas de conteúdo sintético sem rótulo

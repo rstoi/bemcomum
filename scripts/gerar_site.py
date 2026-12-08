@@ -43,6 +43,9 @@ NAV_PRINCIPAL = [
     ("documentos.html", "Documentos"),
 ]
 NAV_RODAPE = [
+    ("especificacoes/documento-fundacional.html", "Documento fundacional"),
+    ("cinco-ondas.html", "Cinco ondas"),
+    ("participe.html", "Participe"),
     ("especificacoes/codigo-de-conduta.html", "Código de Conduta"),
     ("especificacoes/metodologia-perfil.html", "Metodologia"),
     ("GOVERNANCE.html", "Governança"),
@@ -55,6 +58,7 @@ NAV_RODAPE = [
 ]
 
 CSS = """
+main img { display: block; max-width: 100%; height: auto; margin: 1.25rem auto; border-radius: 8px; border: 1px solid #E3E1DA; }
 @font-face{font-family:"Sora";src:url("fontes/sora-latin-wght-normal.woff2") format("woff2");font-weight:100 800;font-display:swap}
 @font-face{font-family:"Inter";src:url("fontes/inter-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
 :root{

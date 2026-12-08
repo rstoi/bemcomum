@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADR-0006: Métrica de aderência ao público · Inteligência para o Bem Comum</title>
+<meta name="description" content="O público adota cada nova tecnologia antes das instituições: 90,5% da população de 10 anos ou mais usa internet (IBGE, PNAD Contínua 2025), 65% dos internautas acessam a rede só pelo celular e 32% já ">
+<link rel="canonical" href="https://bemcomum.app/especificacoes/adr/0006-aderencia-ao-publico">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Inteligência para o Bem Comum">
+<meta property="og:title" content="ADR-0006: Métrica de aderência ao público">
+<meta property="og:description" content="O público adota cada nova tecnologia antes das instituições: 90,5% da população de 10 anos ou mais usa internet (IBGE, PNAD Contínua 2025), 65% dos internautas acessam a rede só pelo celular e 32% já ">
+<meta property="og:url" content="https://bemcomum.app/especificacoes/adr/0006-aderencia-ao-publico">
+<meta name="theme-color" content="#0B7A75">
+<meta property="og:image" content="https://bemcomum.app/identidade/compartilhamento.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../fontes/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../../identidade/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="barra">
+<a class="marca" href="../../index.html" aria-label="Bem Comum, página inicial"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="17" fill="#0B7A75"/><circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity=".85"/><path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity=".9"/><path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav class="nav-desktop" aria-label="Principal"><a href="../../index.html">Início</a><a href="../../como-funciona.html">Como funciona</a><a href="../../ia-transparente.html">IA transparente</a><a href="../../eleitores.html">Eleitores</a><a href="../../parlamentares.html">Parlamentares</a><a href="../../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../../documentos.html">Documentos</a></nav>
+<details class="nav-movel"><summary aria-label="Abrir menu">Menu</summary><nav aria-label="Principal"><a href="../../index.html">Início</a><a href="../../como-funciona.html">Como funciona</a><a href="../../ia-transparente.html">IA transparente</a><a href="../../eleitores.html">Eleitores</a><a href="../../parlamentares.html">Parlamentares</a><a href="../../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../../documentos.html">Documentos</a></nav></details>
+</div></header>
+<div class="status" role="note"><p><strong>Em construção:</strong> ainda não há perfis nem selos publicados. Primeiro ciclo público previsto para o fim de 2027. <a href="../../especificacoes/roadmap.html">Ver cronograma</a></p></div>
+<main id="conteudo">
+<p class="trilha"><a href="../../index.html">Início</a> › <a href="../../documentos.html">Documentos</a> › ADR-0006: Métrica de aderência ao público</p><div class="texto-largo">
+<h1 id="adr-0006-metrica-de-aderencia-ao-publico">ADR-0006: Métrica de aderência ao público</h1>
+<ul>
+<li><strong>Status:</strong> proposta, em consulta pública por 15 dias</li>
+<li><strong>Data:</strong> 2026-12-08</li>
+<li><strong>Decisores:</strong> fundador, no modo fundador (ADR-0008); conselho, quando instalado</li>
+</ul>
+<h2 id="contexto">Contexto</h2>
+<p>O público adota cada nova tecnologia antes das instituições: 90,5% da população de 10 anos ou mais usa internet (IBGE, PNAD Contínua 2025), 65% dos internautas acessam a rede só pelo celular e 32% já usam IA generativa (Cetic.br, TIC Domicílios 2025). Um mandato que presta contas apenas em canais pouco usados cumpre a regra formal e não chega ao eleitor. Ver o <a href="../documento-fundacional.html">documento fundacional</a>, seções 4 e 8.</p>
+<h2 id="decisao">Decisão</h2>
+<ol>
+<li>Criar a métrica <strong>aderência ao público</strong> (A), que pondera cada canal de prestação de contas pela parcela da população que o usa diariamente:</li>
+</ol>
+<p>A = Σ w_c · p_c / Σ w_c</p>
+<p>em que w_c é a parcela da população que usa o canal c (TIC Domicílios, edição mais recente) e p_c vale 1 quando o mandato presta contas nesse canal com a periodicidade mínima.
+2. Canais sem internet entram com peso mínimo garantido, para não penalizar quem atende a população desconectada.
+3. A métrica avalia canal, formato e periodicidade. Nunca mede audiência, seguidores ou engajamento.
+4. A aderência é <strong>informativa</strong> e não compõe o selo até o conselho fixar pesos e limiar.</p>
+<h2 id="alternativas-consideradas">Alternativas consideradas</h2>
+<div class="tabela"><table>
+<thead>
+<tr>
+<th>Alternativa</th>
+<th>Ganho</th>
+<th>Custo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-rotulo="Alternativa">Medir alcance (seguidores, visualizações)</td>
+<td data-rotulo="Ganho">Fácil de coletar</td>
+<td data-rotulo="Custo">Confunde popularidade com transparência; favorece quem tem mais recursos</td>
+</tr>
+<tr>
+<td data-rotulo="Alternativa">Ponderar canais pelo uso do público (escolhida)</td>
+<td data-rotulo="Ganho">Liga a prestação de contas aos hábitos reais do eleitor</td>
+<td data-rotulo="Custo">Depende de pesquisa externa atualizada a cada ano</td>
+</tr>
+<tr>
+<td data-rotulo="Alternativa">Não medir canais</td>
+<td data-rotulo="Ganho">Simplicidade</td>
+<td data-rotulo="Custo">Ignora que a transparência precisa chegar ao público</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="consequencias">Consequências</h2>
+<ul>
+<li>O selo passa a ter um indicador de acesso, além de indicadores de conteúdo.</li>
+<li>Os pesos mudam quando a pesquisa de referência muda; cada atualização é registrada com data e fonte.</li>
+</ul>
+</div>
+<p class="acoes">Fonte desta página: <a href="https://github.com/rstoi/bemcomum/blob/main/especificacoes/adr/0006-aderencia-ao-publico.md">especificacoes/adr/0006-aderencia-ao-publico.md</a> · <a href="https://github.com/rstoi/bemcomum/edit/main/especificacoes/adr/0006-aderencia-ao-publico.md">Sugerir alteração</a> · <a href="../../glossario.html">Glossário</a></p>
+</main>
+<footer><div class="barra">
+<a class="marca" href="../../index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="17" fill="#0B7A75"/><circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity=".85"/><path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity=".9"/><path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav aria-label="Rodapé"><a href="../../especificacoes/documento-fundacional.html">Documento fundacional</a><a href="../../cinco-ondas.html">Cinco ondas</a><a href="../../participe.html">Participe</a><a href="../../especificacoes/codigo-de-conduta.html">Código de Conduta</a><a href="../../especificacoes/metodologia-perfil.html">Metodologia</a><a href="../../GOVERNANCE.html">Governança</a><a href="../../especificacoes/roadmap.html">Cronograma</a><a href="../../perguntas-frequentes.html">Perguntas frequentes</a><a href="../../glossario.html">Glossário</a><a href="../../agentes/index.html">Squad de agentes</a><a href="../../identidade/index.html">Identidade visual</a><a href="../../repositorio.html">Sobre o repositório</a><a href="https://github.com/rstoi/bemcomum">GitHub</a></nav>
+<p>Publicação automática do repositório <a href="https://github.com/rstoi/bemcomum">rstoi/bemcomum</a>. Projeto apartidário, sem financiamento de quem é avaliado. Textos sob CC BY-SA 4.0; código sob MIT.</p>
+</div></footer>
+</body>
+</html>

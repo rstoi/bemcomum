@@ -21,5 +21,8 @@ Documentos vivos. Licença CC BY-SA 4.0.
 | [0003](adr/0003-independencia-financeira.md) | Nenhuma receita de quem é avaliado | Proposta |
 | [0004](adr/0004-licenciamento.md) | Licenças por tipo de conteúdo; marca do selo | Proposta |
 | [0005](adr/0005-transparencia-no-uso-de-ia.md) | Dimensão D4: transparência no uso de IA | Proposta |
+| [0006](adr/0006-aderencia-ao-publico.md) | Métrica de aderência ao público | Proposta, em consulta pública |
+| [0007](adr/0007-indice-de-adesao-tecnologica.md) | Índice de Adesão Tecnológica dos atores públicos | Proposta, em consulta pública |
+| [0008](adr/0008-modo-fundador-e-agente-de-desenvolvimento.md) | Modo fundador e Agente de Desenvolvimento Organizacional | Proposta, em consulta pública |
 
 Todo o histórico permanece público.
