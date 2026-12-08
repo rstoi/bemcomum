@@ -12,6 +12,19 @@ A confiança, porém, cai. A confiança em notícias no Brasil chegou a 36% em 2
 
 **Proposição de valor do Bem Comum:** dar ao público, no canal que ele já usa, uma forma verificável de saber se um mandato acompanha seus hábitos de transparência. O mandato adere voluntariamente; o selo mede procedimentos, nunca opiniões ou posições políticas.
 
+**Resultados e benefícios esperados.** O Bem Comum gera valor para os três lados da representação:
+
+| Para quem | Benefício | Como aparece na prática |
+| --- | --- | --- |
+| Cidadão | Informação confiável em segundos, no celular | Resposta curta, com a fonte original junto |
+| Cidadão | Voto mais bem informado | Histórico verificável de cada mandato, igual para todos |
+| Mandato | Reconhecimento público verificável | Selo anual que comprova boas práticas de transparência |
+| Mandato | Gabinete mais eficiente | Menos atendimento repetido; uso de IA com regras claras |
+| Mandato | Proteção contra informação falsa | Registro público para responder a afirmações incorretas |
+| País | Debate com base comum | Regra única, aberta e reproduzível, aceita por grupos distintos |
+| País | Gasto público mais eficiente e bem comunicado | Custo por atendimento menor e resultados visíveis |
+| País | Bem público digital reutilizável | Código aberto adotável por outras casas legislativas e municípios |
+
 O documento propõe três instrumentos de medição: a aderência ao público, que avalia canais e formatos de prestação de contas; o Índice de Adesão Tecnológica (IAT), que compara mandatos, partidos e órgãos com o público; e um estudo pré-registrado que compara atuação tradicional e atuação com IA. Os três começam informativos, com método e dados abertos, até aprovação do conselho.
 
 **Estrutura do documento:**
@@ -21,7 +34,7 @@ O documento propõe três instrumentos de medição: a aderência ao público, q
 | Fundamentos | 1. Conceitos · 2. Fundamentos teóricos | Por que o público lidera a adoção e por que instituições envelhecem? |
 | Diagnóstico | 3. Cinco ondas · 4. Hábitos · 5. Jobs do cidadão · 6. Movimentos sociais · 7. Tendências | O que o público faz, quer e fará? |
 | Proposta | 8. Proposta · 9. Oportunidades · 10. IAT · 11. Comparação quantitativa | Como medir e induzir a aderência dos atores públicos? |
-| Resultados | 12. Impacto · 13. Riscos · 14. Plano de ação · 15. Agente de desenvolvimento organizacional · 16. Participação de pessoas · 17. Acompanhamento | Que benefício esperar, com que limites, em que prazo e quem conduz a evolução? |
+| Resultados | 12. Resultados e benefícios · 13. Riscos · 14. Plano de ação · 15. Agente de desenvolvimento organizacional · 16. Participação de pessoas · 17. Acompanhamento | Que benefício esperar, com que limites, em que prazo e quem conduz a evolução? |
 
 ## 1. Conceitos
 
@@ -47,9 +60,9 @@ Duas tradições sustentam o projeto. A teoria da inovação explica por que as 
 | --- | --- | --- |
 | Schumpeter, *Teoria do desenvolvimento econômico* (1911) | Inovação como "novas combinações": novo produto, método, mercado, fonte de insumo ou organização | O selo é inovação de método e de organização na relação entre mandato e eleitor |
 | Schumpeter, *Business Cycles* (1939) | Ondas longas de inovação, nomeadas em homenagem a Kondratiev | Base teórica das cinco ondas tecnológicas |
-| Schumpeter, *Capitalismo, socialismo e democracia* (1942) | Destruição criadora; democracia como competição entre lideranças pelo voto | Transparência verificável vira atributo competitivo na disputa pelo voto; quem adota pressiona os demais |
+| Schumpeter, *Capitalismo, socialismo e democracia* (1942) | Destruição criadora; democracia como competição entre lideranças pelo voto | Transparência verificável vira atributo competitivo na disputa pelo voto; quem adota inspira os demais |
 | Toffler, *O choque do futuro* (1970) | Descompasso entre a velocidade da mudança e a capacidade de adaptação | Fundamenta o "atraso de adoção" entre público e instituições |
-| Toffler, *A terceira onda* (1980) | Ondas agrícola, industrial e da informação; o "prossumidor", que produz e consome | O cidadão deixa de só receber informação e passa a produzi-la e fiscalizar |
+| Toffler, *A terceira onda* (1980) | Ondas agrícola, industrial e da informação; o "prossumidor", que produz e consome | O cidadão deixa de só receber informação e passa a produzi-la e a melhorá-la |
 | Toffler, *Powershift* (1990) | O poder migra para quem controla o conhecimento | Abrir dados do mandato redistribui poder ao cidadão |
 | Drucker, *Inovação e espírito empreendedor* (1985) | Inovação sistemática a partir de fontes, entre elas a mudança de percepção | A queda de confiança do público é uma fonte de inovação, e o selo responde a ela |
 | Christensen, *O dilema da inovação* (1997) | Inovação disruptiva entra pela base, simples e barata, e sobe | O selo começa voluntário e simples, em mandatos novos ou menores, antes de virar padrão |
@@ -71,9 +84,9 @@ Para Adizes, toda organização percorre fases determinadas pelo equilíbrio ent
 | Adolescência | Conflito entre improviso e profissionalização | Primeira tentativa de processos e dados organizados | D2 como roteiro de profissionalização |
 | Plenitude | Resultado e controle em equilíbrio | Inova e presta contas ao mesmo tempo | Selo pleno; referência para outros |
 | Estabilidade e Aristocracia | Forma acima do resultado; conforto com o que já funciona | Para de adotar novas ondas; transparência formal, pouco usada | IAT mostra o atraso de adoção em relação ao público |
-| Burocracia incipiente, Burocracia e Morte | Busca de culpados; regras se tornam fim | Sistemas fechados; informação como defesa | Dados públicos permitem ao cidadão fiscalizar mesmo sem colaboração |
+| Burocracia incipiente, Burocracia e Morte | Busca de culpados; regras se tornam fim | Sistemas fechados; informação como defesa | Oferecer um caminho de renovação, com metas simples e reconhecimento público a cada avanço |
 
-**Os papéis PAEI aplicados ao mandato.** Adizes descreve quatro papéis gerenciais: Produzir resultados (P), Administrar (A), Empreender (E) e Integrar (I). No envelhecimento, E desaparece primeiro e A domina. O selo cobra os quatro ao mesmo tempo:
+**Os papéis PAEI aplicados ao mandato.** Adizes descreve quatro papéis gerenciais: Produzir resultados (P), Administrar (A), Empreender (E) e Integrar (I). No envelhecimento, E desaparece primeiro e A domina. O selo reconhece os quatro ao mesmo tempo:
 
 - **P:** entregas ao eleitor, medidas pelo tempo de resposta.
 - **A:** registros e trilhas de decisão (D1 e D2).
@@ -124,7 +137,7 @@ No JTBD, as pessoas "contratam" uma solução para progredir numa circunstância
 | Quando recebo uma afirmação sobre um político, quero conferir a fonte em segundos, para não repassar algo falso | Funcional e social | Agências de checagem, IA genérica | Resposta sempre com link para o registro original | Parcela de respostas com fonte; tempo até a resposta |
 | Quando vejo um texto ou vídeo do mandato, quero saber se foi feito com IA, para avaliar quem está falando comigo | Emocional | Intuição | Rotulagem e registro de uso de IA (D4) | Conteúdo sintético rotulado sobre o detectado |
 | Quando levo um problema ao gabinete, quero acompanhar o pedido, para saber se alguém agiu | Funcional | Telefone e mensagens sem retorno | Trilha do pedido ao resultado (D2) | Tempo mediano de resposta |
-| Quando sinto que pago imposto sem ver retorno, quero ver como meu representante gasta, para sentir que tenho controle | Emocional | Portais oficiais complexos | Gastos recalculáveis, legíveis no celular | Consultas de gastos por mês |
+| Quando sinto que pago imposto sem ver retorno, quero ver como meu representante gasta, para confiar que meu imposto gera resultado | Emocional | Portais oficiais complexos | Gastos recalculáveis, legíveis no celular | Consultas de gastos por mês |
 | Quando discuto política com quem pensa diferente, quero uma base de fatos que os dois aceitem, para conversar sem brigar | Social | Nenhuma fonte comum | Regra única, aberta e reproduzível | Adesão equilibrada entre partidos e regiões |
 | Quando tenho pouco dado no celular, quero consultar sem vídeo nem aplicativo novo, para não gastar o pacote | Funcional | Desistência | Consulta por mensageiro e páginas leves | Tamanho médio da resposta, em KB |
 
@@ -132,16 +145,16 @@ No JTBD, as pessoas "contratam" uma solução para progredir numa circunstância
 
 ## 6. Movimentos sociais e cultura digital
 
-O público já fiscaliza mandatos com tecnologia própria, sem esperar convite. O caso de referência é a Operação Serenata de Amor: lançada em setembro de 2016 com financiamento coletivo de mais de 1.200 pessoas, criou a Rosie, uma IA de código aberto que analisa reembolsos da cota parlamentar ([GitHub do projeto](https://www.github.com/okfn-brasil/serenata-de-amor); [Gazeta do Povo](https://www.gazetadopovo.com.br/vida-publica/cacador-de-corruptos-robo-rosie-faz-deputados-devolverem-dinheiro-publico-11kqdeqg25csn9uwmrojgog0c)).
+O público já cria, por iniciativa própria, tecnologia que torna a informação pública mais útil e compreensível. O caso de referência é a Operação Serenata de Amor: lançada em setembro de 2016 com financiamento coletivo de mais de 1.200 pessoas, criou a Rosie, uma IA de código aberto que analisa reembolsos da cota parlamentar ([GitHub do projeto](https://www.github.com/okfn-brasil/serenata-de-amor); [Gazeta do Povo](https://www.gazetadopovo.com.br/vida-publica/cacador-de-corruptos-robo-rosie-faz-deputados-devolverem-dinheiro-publico-11kqdeqg25csn9uwmrojgog0c)).
 
 Quatro movimentos definem a cultura digital que o mandato encontra:
 
-1. **Fiscalização cívica com dados abertos.** Grupos voluntários transformam bases públicas em ferramentas de controle social, em código aberto e com financiamento dos próprios cidadãos.
+1. **Inovação cívica com dados abertos.** Grupos voluntários transformam bases públicas em serviços úteis ao cidadão, em código aberto e com financiamento dos próprios cidadãos.
 2. **Organização em rede.** Mobilizações de diferentes orientações se formam por redes e mensageiros, sem estrutura central, em dias e não em meses.
 3. **Mediação por criadores e por IA.** Um terço se informa por criadores de conteúdo, e os chatbots são a única fonte de notícia em crescimento ([Reuters Institute](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/how-brazilians-get-their-news)).
 4. **Recolhimento em círculos próximos.** 70% hesitam em confiar em quem pensa diferente ([Edelman Trust Barometer 2026](https://mundodomarketing.com.br/7-em-cada-10-brasileiros-hesitam-em-confiar-em-quem-pensa-diferente-como-isso-impacta-o-mundo-corporativo)). Compartilhar, comentar e conversar sobre notícias caiu 20, 29 e 23 pontos em uma década.
 
-O quadro tem duas faces. A capacidade técnica do público para fiscalizar nunca foi tão alta; a disposição para dialogar entre grupos nunca foi tão baixa. Uma regra de verificação igual para todos, aberta e reproduzível, é um dos poucos terrenos que grupos distintos aceitam compartilhar.
+O quadro tem duas faces. A capacidade técnica do público para usar dados públicos nunca foi tão alta; a disposição para dialogar entre grupos nunca foi tão baixa. Uma regra de verificação igual para todos, aberta e reproduzível, é um dos poucos terrenos que grupos distintos aceitam compartilhar.
 
 ## 7. Tendências 2027–2030
 
@@ -195,7 +208,7 @@ O mandato que adota os hábitos do público ganha eficiência e confiança ao me
 | Dados legíveis por máquina | Pergunta à IA | Mantém gastos, agenda e votos em formato aberto e atualizado | Menos pedidos manuais de informação | Respostas de terceiros citam a fonte correta |
 | Declaração de uso de IA | Usa IA e sabe que outros usam | Declara onde a IA escreveu, resumiu ou decidiu, e quanto custou | Gabinete produz mais com a mesma equipe | Eleitor separa voz humana de texto gerado |
 | Resposta conversacional com fonte | Conversa em vez de ler documentos | Oferece assistente que responde sobre o mandato e sempre cita o registro | Atendimento em escala, 24 horas | Cada resposta pode ser conferida |
-| Fiscalização cívica bem-vinda | Cria ferramentas próprias de controle social | Publica dados no formato que essas ferramentas usam | Erros detectados cedo, a custo zero | Controle social contínuo |
+| Colaboração cívica bem-vinda | Cria ferramentas próprias a partir de dados abertos | Publica dados no formato que essas ferramentas usam | Melhorias sugeridas pelo público, a custo zero | Confiança construída com participação |
 | Acesso para quem tem pouco dado | 87% das classes DE dependem só do plano de dados | Páginas leves, texto antes de vídeo, canal sem custo de dados | Alcance maior por real investido | Transparência que chega à maioria |
 
 Nenhuma dessas oportunidades exige tecnologia proprietária. Todas exigem disciplina: publicar sempre, no mesmo formato, com a fonte junto.
@@ -228,7 +241,7 @@ O Índice de Adesão Tecnológica (IAT) mede, para cada mandato, partido e órg�
 IAT_a = \frac{\sum_{o} b_o \, \frac{n_{a,o}}{4}}{\sum_{o} b_o}
 ```
 
-Na fórmula, n é o nível de maturidade do ator a na onda o, e b é a parcela do público que já adotou o hábito daquela onda (por exemplo, 0,905 para internet e 0,32 para IA generativa, segundo IBGE e Cetic.br). Ondas mais difundidas no público pesam mais: o ator é cobrado primeiro pelo que a maioria já faz.
+Na fórmula, n é o nível de maturidade do ator a na onda o, e b é a parcela do público que já adotou o hábito daquela onda (por exemplo, 0,905 para internet e 0,32 para IA generativa, segundo IBGE e Cetic.br). Ondas mais difundidas no público pesam mais: o ator é reconhecido primeiro por acompanhar o que a maioria já faz.
 
 **Atraso de adoção.** Medida complementar, em anos: a diferença entre a data em que o ator atingiu nível 2 numa onda e a data em que mais da metade do público adotou aquele hábito. Valor negativo indica ator à frente do público.
 
@@ -303,9 +316,9 @@ O piloto de 30 mandatos detecta apenas efeitos grandes. Para efeitos moderados, 
 
 **7. Cronograma proposto.** Pré-registro e linha de base no 1º trimestre de 2027; piloto com 30 mandatos por grupo até o fim de 2027; primeiro relatório comparativo no 1º trimestre de 2028; ampliação para 60 por grupo a partir de então.
 
-## 12. Impacto e benefício ao cidadão e ao país
+## 12. Resultados e benefícios para o cidadão, o mandato e o país
 
-O cidadão ganha tempo, acesso e prova; o país ganha eficiência no gasto, confiança verificável e uma base comum para o debate. Esses ganhos dependem de adesão em escala e só serão atribuídos ao projeto quando o estudo comparativo da seção anterior os confirmar.
+O cidadão ganha tempo, acesso e informação confiável; o mandato ganha reconhecimento, eficiência e proteção contra informação falsa; o país ganha eficiência no gasto, confiança verificável e uma base comum para o debate. Esses ganhos dependem de adesão em escala e só serão atribuídos ao projeto quando o estudo comparativo da seção anterior os confirmar.
 
 ![Teoria de mudança: compromisso, monitoramento, cidadão e país](../identidade/fig-teoria-de-mudanca.png)
 
@@ -319,12 +332,15 @@ Cada adesão reconhecida publicamente torna mais custoso, para os demais, ficar 
 | --- | --- | --- | --- |
 | Cidadão | Resposta mais rápida do mandato | Tempo mediano de resposta, em dias | 12 meses |
 | Cidadão | Acesso sem barreira de renda ou de dados | Parcela da prestação de contas em canais leves e no mensageiro | 12 meses |
-| Cidadão | Poder conferir qualquer afirmação do mandato | Parcela de respostas com link para o registro original | 12 meses |
+| Cidadão | Confiança no que lê sobre o mandato | Parcela de respostas com link para o registro original | 12 meses |
 | Cidadão | Saber quando a IA falou pelo mandato | Conteúdo sintético rotulado sobre o total detectado | 12 meses |
-| Cidadão | Voz para corrigir erros | Contestações recebidas e prazo de resposta | 12 meses |
-| País | Gasto público mais eficiente | Custo de gabinete por atendimento concluído | 2 a 3 anos |
-| País | Fiscalização cívica contínua e barata | Ferramentas e estudos independentes que usam os dados do selo | 2 a 3 anos |
-| País | Ambiente informacional mais íntegro | Correções e contestações procedentes por 100 publicações | 2 a 3 anos |
+| Cidadão | Voz para sugerir e corrigir | Contribuições recebidas e prazo de resposta | 12 meses |
+| Mandato | Reconhecimento público verificável | Mandatos com selo e consultas ao selo | 12 meses |
+| Mandato | Gabinete mais eficiente | Custo de gabinete por atendimento concluído | 12 a 24 meses |
+| Mandato | Proteção contra informação falsa | Afirmações incorretas respondidas com registro | 12 a 24 meses |
+| País | Gasto público mais eficiente | Custo por atendimento concluído, no conjunto dos aderentes | 2 a 3 anos |
+| País | Inovação cívica contínua e de baixo custo | Ferramentas, serviços e estudos independentes que usam os dados do selo | 2 a 3 anos |
+| País | Ambiente informacional mais íntegro | Correções por 100 publicações | 2 a 3 anos |
 | País | Base comum para grupos que não confiam entre si | Adesão equilibrada entre partidos e regiões | 4 anos, um ciclo eleitoral |
 | País | Bem público digital reutilizável | Reuso do código aberto por outras casas legislativas, municípios e países | 4 anos ou mais |
 
