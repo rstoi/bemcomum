@@ -1,6 +1,6 @@
 # Metodologia do perfil de conduta e do selo
 
-**Versão metodológica:** `2026.12-proposta` · Status: proposta para o conselho metodológico.
+**Versão metodológica:** `2026.12-proposta` (inclui D4, ADR-0005) · Status: proposta para o conselho metodológico.
 
 Estrutura segundo o *Handbook on Constructing Composite Indicators* (OCDE/JRC, 2008): quadro teórico → seleção de indicadores → tratamento de dados ausentes → normalização → ponderação e agregação → incerteza e sensibilidade → publicação com decomposição.
 
@@ -21,8 +21,18 @@ Estrutura segundo o *Handbook on Constructing Composite Indicators* (OCDE/JRC, 2
 | D3 | `d3_declaracao_interesses` | 1 se declaração anual vigente | 1 | Registro do aderente |
 | D3 | `d3_identidade_contas` | 1 se identidade verificada e contas TSE regulares | 1 | gov.br/ICP-Brasil; TSE |
 | D3 | `d3_resposta_pedidos` | Pedidos respondidos em ≤ 15 dias úteis | Pedidos enviados | Registro da plataforma |
+| D4 Transparência no uso de IA | `d4_politica_ia` | 1 se política de uso de IA vigente e completa | 1 | Publicação do aderente |
+| D4 | `d4_declaracao_proposicoes` | PLs de autoria com declaração de uso de IA (inclusive "sem uso") | PLs de autoria apresentados | API Câmara + registro do aderente |
+| D4 | `d4_consistencia_gastos` | Despesas com fornecedores de IA presentes no registro de ferramentas | Despesas com fornecedores de IA identificados | CEAP (API Câmara) × lista pública de fornecedores de IA × registro |
+| D4 | `d4_rotulagem_sintetico` | Peças sintéticas verificadas que estavam rotuladas | Peças sintéticas confirmadas por revisor | Amostra dos canais oficiais + verificação humana |
 
 Todo indicador é uma **proporção de eventos elegíveis** em [0, 1], com numerador e denominador publicados. Não há normalização adicional.
+
+### D4 e o Observatório de uso de IA
+
+D4 mede declaração, rotulagem e consistência, nunca a quantidade de uso; declarar "sem uso de IA" cumpre o indicador ([ADR-0005](adr/0005-transparencia-no-uso-de-ia.md)). Detecção automática de conteúdo sintético apenas abre verificação humana e nunca gera evento descumprido sozinha. D4 é informativa no piloto e entra no selo quando o conselho fixar τ₄.
+
+Separado do perfil, o **Observatório de uso de IA** publica estatísticas descritivas a partir dos registros: ferramentas declaradas, finalidades (redação, pesquisa, análise de dados, atendimento ao cidadão, tradução, imagem e vídeo, outra), proporção de usos com revisão humana e gasto declarado com IA em R$. O observatório não atribui nota nem ranking. Formato do registro: [`registro-ia.schema.json`](../nucleo/esquemas/registro-ia.schema.json).
 
 ## 3. Dados ausentes
 
@@ -37,7 +47,7 @@ Todo indicador é uma **proporção de eventos elegíveis** em [0, 1], com numer
 - **Selo (regra não compensatória):**
 
 ```
-Selo_i = 1  se  D1_i ≥ τ1  e  D2_i ≥ τ2  e  D3_i ≥ τ3
+Selo_i = 1  se  D1_i ≥ τ1  e  D2_i ≥ τ2  e  D3_i ≥ τ3  [e  D4_i ≥ τ4, após calibração]
 ```
 
 ## 5. Incerteza
@@ -57,7 +67,7 @@ Para cada dimensão: média por partido e por posição governo/oposição, dife
 
 ## 8. Partidos
 
-Instrumento separado (a especificar em ADR): prestação de contas anual partidária, critérios publicados de distribuição de recursos entre candidaturas e proporção da bancada com selo.
+Instrumento separado (a especificar em ADR): prestação de contas anual partidária, critérios publicados de distribuição de recursos entre candidaturas e proporção da bancada com selo. Para IA: política partidária de uso de IA publicada, rotulagem de conteúdo sintético na propaganda partidária e eleitoral (conferida por amostra), despesas com fornecedores de IA identificadas na prestação de contas e proporção da bancada com D4 acima do limiar.
 
 ## 9. Reprodutibilidade
 

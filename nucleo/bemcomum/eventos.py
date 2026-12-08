@@ -20,9 +20,16 @@ INDICADORES: dict[str, str] = {
     "d3_declaracao_interesses": "D3",
     "d3_identidade_contas": "D3",
     "d3_resposta_pedidos": "D3",
+    # D4: transparência no uso de IA (ADR-0005) — mede declaração, nunca quantidade de uso
+    "d4_politica_ia": "D4",
+    "d4_declaracao_proposicoes": "D4",
+    "d4_consistencia_gastos": "D4",
+    "d4_rotulagem_sintetico": "D4",
 }
 
-DIMENSOES: tuple[str, ...] = ("D1", "D2", "D3")
+DIMENSOES: tuple[str, ...] = ("D1", "D2", "D3", "D4")
+# Dimensões sempre exigidas pelo selo; D4 entra quando o conselho fixar seu limiar (ADR-0005)
+DIMENSOES_SELO_OBRIGATORIAS: tuple[str, ...] = ("D1", "D2", "D3")
 
 
 @dataclass(frozen=True)

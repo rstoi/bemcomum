@@ -8,9 +8,10 @@ Implementação de referência de [especificacoes/metodologia-perfil.md](../espe
 |---|---|
 | `proveniencia.py` | `Evidencia`: fonte, URL, data de coleta e SHA-256 do conteúdo |
 | `eventos.py` | `Evento` elegível e catálogo de indicadores por dimensão |
-| `perfil.py` | Perfil D1–D3: proporções, média dos aplicáveis, IC 90% por bootstrap com semente fixa, hash da entrada |
+| `perfil.py` | Perfil D1–D4: proporções, média dos aplicáveis, IC 90% por bootstrap com semente fixa, hash da entrada |
 | `selo.py` | Regra não compensatória; `indeterminado` quando o IC contém o limiar; marca revisão humana |
 | `neutralidade.py` | Auditoria por partido e posição governo/oposição; correlação valor × volume de eventos |
+| `ia.py` | D4 — transparência no uso de IA: registro público de ferramentas, consistência com gastos, declaração em proposições e Observatório descritivo (sem nota) |
 | `camara.py` | Adaptador da API de Dados Abertos da Câmara v2 (votos nominais, CEAP) com proveniência |
 
 ## Uso

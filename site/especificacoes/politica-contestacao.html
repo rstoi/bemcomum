@@ -6,15 +6,32 @@
 <title>Política de revisão humana e contestação · Inteligência para o Bem Comum</title>
 <meta name="description" content="Base: LGPD, art. 20 (revisão de decisões automatizadas que definem perfil); ADR-0002.">
 <link rel="canonical" href="https://bemcomum.app/especificacoes/politica-contestacao">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Inteligência para o Bem Comum">
+<meta property="og:title" content="Política de revisão humana e contestação">
+<meta property="og:description" content="Base: LGPD, art. 20 (revisão de decisões automatizadas que definem perfil); ADR-0002.">
+<meta property="og:url" content="https://bemcomum.app/especificacoes/politica-contestacao">
+<meta name="theme-color" content="#0B7A75">
+<meta property="og:image" content="https://bemcomum.app/identidade/compartilhamento.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fontes/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../identidade/marca.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
-<header><div class="barra"><a class="marca" href="../index.html">Inteligência para o Bem Comum</a>
-<nav><a href="../index.html">Início</a> <a href="../especificacoes/codigo-de-conduta.html">Código de Conduta</a> <a href="../especificacoes/metodologia-perfil.html">Metodologia</a> <a href="../GOVERNANCE.html">Governança</a> <a href="../especificacoes/roadmap.html">Roadmap</a> <a href="../especificacoes/index.html">Especificações</a> <a href="https://github.com/rstoi/bemcomum">GitHub</a></nav></div></header>
-<main>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="barra">
+<a class="marca" href="../index.html" aria-label="Bem Comum, página inicial"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="17" fill="#0B7A75"/><circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity=".85"/><path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity=".9"/><path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav class="nav-desktop" aria-label="Principal"><a href="../index.html">Início</a><a href="../como-funciona.html">Como funciona</a><a href="../ia-transparente.html">IA transparente</a><a href="../eleitores.html">Eleitores</a><a href="../parlamentares.html">Parlamentares</a><a href="../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../documentos.html">Documentos</a></nav>
+<details class="nav-movel"><summary aria-label="Abrir menu">Menu</summary><nav aria-label="Principal"><a href="../index.html">Início</a><a href="../como-funciona.html">Como funciona</a><a href="../ia-transparente.html">IA transparente</a><a href="../eleitores.html">Eleitores</a><a href="../parlamentares.html">Parlamentares</a><a href="../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../documentos.html">Documentos</a></nav></details>
+</div></header>
+<div class="status" role="note"><p><strong>Em construção:</strong> ainda não há perfis nem selos publicados. Primeiro ciclo público previsto para o fim de 2027. <a href="../especificacoes/roadmap.html">Ver cronograma</a></p></div>
+<main id="conteudo">
+<p class="trilha"><a href="../index.html">Início</a> › <a href="../documentos.html">Documentos</a> › Política de revisão humana e contestação</p><div class="texto-largo">
 <h1 id="politica-de-revisao-humana-e-contestacao">Política de revisão humana e contestação</h1>
 <p>Base: LGPD, art. 20 (revisão de decisões automatizadas que definem perfil); <a href="adr/0002-ia-confinada-e-reprodutibilidade.html">ADR-0002</a>.</p>
+<nav class="sumario" aria-label="Nesta página"><strong>Nesta página</strong><ul><li><a href="#quando-a-revisao-humana-e-obrigatoria">Quando a revisão humana é obrigatória</a></li><li><a href="#fluxo">Fluxo</a></li><li><a href="#linguagem-da-publicacao">Linguagem da publicação</a></li><li><a href="#correcao-de-erro">Correção de erro</a></li></ul></nav>
 <h2 id="quando-a-revisao-humana-e-obrigatoria">Quando a revisão humana é obrigatória</h2>
 <ul>
 <li>Qualquer dimensão abaixo do limiar.</li>
@@ -22,7 +39,7 @@
 <li>Qualquer contestação recebida.</li>
 </ul>
 <h2 id="fluxo">Fluxo</h2>
-<table>
+<div class="tabela"><table>
 <thead>
 <tr>
 <th>Etapa</th>
@@ -33,45 +50,48 @@
 </thead>
 <tbody>
 <tr>
-<td>1. Notificação prévia ao aderente, com evidências por evento</td>
-<td>Antes de qualquer publicação desfavorável</td>
-<td>Plataforma</td>
-<td>Data da notificação</td>
+<td data-rotulo="Etapa">1. Notificação prévia ao aderente, com evidências por evento</td>
+<td data-rotulo="Prazo">Antes de qualquer publicação desfavorável</td>
+<td data-rotulo="Responsável">Plataforma</td>
+<td data-rotulo="Registro público">Data da notificação</td>
 </tr>
 <tr>
-<td>2. Manifestação do aderente</td>
-<td>15 dias úteis</td>
-<td>Aderente</td>
-<td>Íntegra, se o aderente autorizar</td>
+<td data-rotulo="Etapa">2. Manifestação do aderente</td>
+<td data-rotulo="Prazo">15 dias úteis</td>
+<td data-rotulo="Responsável">Aderente</td>
+<td data-rotulo="Registro público">Íntegra, se o aderente autorizar</td>
 </tr>
 <tr>
-<td>3. Revisão humana</td>
-<td>10 dias úteis após a manifestação</td>
-<td>Revisor designado, distinto de quem configurou o cálculo</td>
-<td>Decisão e motivo</td>
+<td data-rotulo="Etapa">3. Revisão humana</td>
+<td data-rotulo="Prazo">10 dias úteis após a manifestação</td>
+<td data-rotulo="Responsável">Revisor designado, distinto de quem configurou o cálculo</td>
+<td data-rotulo="Registro público">Decisão e motivo</td>
 </tr>
 <tr>
-<td>4. Recurso ao comitê recursal</td>
-<td>10 dias úteis após a revisão</td>
-<td>Comitê recursal</td>
-<td>Decisão fundamentada</td>
+<td data-rotulo="Etapa">4. Recurso ao comitê recursal</td>
+<td data-rotulo="Prazo">10 dias úteis após a revisão</td>
+<td data-rotulo="Responsável">Comitê recursal</td>
+<td data-rotulo="Registro público">Decisão fundamentada</td>
 </tr>
 <tr>
-<td>5. Publicação</td>
-<td>Após a decisão final</td>
-<td>Plataforma</td>
-<td>Perfil, evidências e histórico da contestação</td>
+<td data-rotulo="Etapa">5. Publicação</td>
+<td data-rotulo="Prazo">Após a decisão final</td>
+<td data-rotulo="Responsável">Plataforma</td>
+<td data-rotulo="Registro público">Perfil, evidências e histórico da contestação</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="linguagem-da-publicacao">Linguagem da publicação</h2>
 <p>Somente fatos verificáveis, com número e fonte: "justificou 41 de 58 votações nominais no prazo (71%; fonte: …)". Vedados adjetivos, comparações pessoais e inferências de intenção.</p>
 <h2 id="correcao-de-erro">Correção de erro</h2>
 <p>Erro material reconhecido é corrigido em até 2 dias úteis, com nota de correção visível no perfil e no histórico.</p>
+</div>
+<p class="acoes">Fonte desta página: <a href="https://github.com/rstoi/bemcomum/blob/main/especificacoes/politica-contestacao.md">especificacoes/politica-contestacao.md</a> · <a href="https://github.com/rstoi/bemcomum/edit/main/especificacoes/politica-contestacao.md">Sugerir alteração</a> · <a href="../glossario.html">Glossário</a></p>
 </main>
 <footer><div class="barra">
-<p>Publicação automática do repositório <a href="https://github.com/rstoi/bemcomum">rstoi/bemcomum</a> · <a href="https://github.com/rstoi/bemcomum/blob/main/especificacoes/politica-contestacao.md">ver esta página no GitHub</a>.
-Projeto apartidário. Conteúdo sob CC BY-SA 4.0; código sob MIT (<a href="../LICENSING.html">licenciamento</a>).</p>
+<a class="marca" href="../index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="32" r="17" fill="#0B7A75"/><circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity=".85"/><path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity=".9"/><path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav aria-label="Rodapé"><a href="../especificacoes/codigo-de-conduta.html">Código de Conduta</a><a href="../especificacoes/metodologia-perfil.html">Metodologia</a><a href="../GOVERNANCE.html">Governança</a><a href="../especificacoes/roadmap.html">Cronograma</a><a href="../perguntas-frequentes.html">Perguntas frequentes</a><a href="../glossario.html">Glossário</a><a href="../agentes/index.html">Squad de agentes</a><a href="../identidade/index.html">Identidade visual</a><a href="../repositorio.html">Sobre o repositório</a><a href="https://github.com/rstoi/bemcomum">GitHub</a></nav>
+<p>Publicação automática do repositório <a href="https://github.com/rstoi/bemcomum">rstoi/bemcomum</a>. Projeto apartidário, sem financiamento de quem é avaliado. Textos sob CC BY-SA 4.0; código sob MIT.</p>
 </div></footer>
 </body>
 </html>
