@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bem Comum">
   <title>Bem Comum</title>
-  <!-- Dois círculos: representante e representados. A interseção é o que se torna comum e verificável. -->
-  <circle cx="24" cy="32" r="17" fill="#0B7A75"/>
-  <circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity="0.85"/>
-  <path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity="0.9"/>
-  <path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bloco reversível em perspectiva isométrica: lido como convexo ou côncavo, o mesmo fato visto pelo representante e pelos representados. -->
+  <rect width="64" height="64" rx="14" fill="#050B14"/>
+  <path d="M32 7L53.65 19.5L32 32L10.35 19.5Z" fill="#7FF5E0"/>
+  <path d="M10.35 19.5L32 32V57L10.35 44.5Z" fill="#0E6E7A"/>
+  <path d="M32 32L53.65 19.5V44.5L32 57Z" fill="#17A9AE"/>
+  <path d="M32 7L53.65 19.5V44.5L32 57L10.35 44.5V19.5Z" fill="none" stroke="#3FE0C5" stroke-width="1.2" stroke-opacity=".55"/>
+  <path d="M24.5 19.6l5.2 3.1l9.6-7.2" fill="none" stroke="#FFB86B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

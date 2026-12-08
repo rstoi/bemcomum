@@ -4,9 +4,15 @@ A identidade do Bem Comum comunica três atributos: **verificável**, **apartid�
 
 <p><img src="logo-horizontal.svg" alt="Logo Bem Comum" width="360"></p>
 
+## Conceito: abissal
+
+O site e as peças usam um ambiente de oceano profundo: fundo que escurece com a profundidade da página e destaques em tons bioluminescentes. A luz própria do abismo comunica o atributo central do projeto: informação que fica visível por iniciativa de quem a publica, em um ambiente onde nada mais ilumina.
+
+A geometria segue a tradição de M. C. Escher, com desenhos próprios do projeto: tesselação de blocos isométricos, figura reversível e padrões que se dissolvem no fundo. Nenhuma obra de Escher é reproduzida.
+
 ## Símbolo
 
-Dois círculos sobrepostos representam o representante e os representados. A área comum entre eles, em tom escuro, é o que se torna público e verificável. O traço âmbar de verificação marca o compromisso conferido.
+Um bloco isométrico de três faces. A figura é reversível: pode ser lida como cubo saliente ou como canto côncavo, conforme o ponto de vista. Representa o mesmo fato visto pelo representante e pelos representados. O traço âmbar sobre a face superior marca o compromisso conferido.
 
 <p><img src="marca.svg" alt="Símbolo Bem Comum" width="96"></p>
 
@@ -20,18 +26,34 @@ Dois círculos sobrepostos representam o representante e os representados. A ár
 
 ## Cores
 
-A paleta evita as cores associadas a partidos e campanhas no Brasil (vermelho, azul-e-amarelo, verde-e-amarelo nacional, laranja) e usa verde-água como cor principal.
+A paleta evita as combinações associadas a partidos e campanhas no Brasil (vermelho, azul-e-amarelo, verde-e-amarelo nacional, laranja). O fundo é azul-abissal quase negro; a cor principal é o ciano bioluminescente.
 
 | Nome | Hex | Uso |
 | --- | --- | --- |
-| Verde Comum | `#0B7A75` | Cor principal, links, botões |
-| Verde Claro | `#5CC6B9` | Apoio, gradientes, gráficos |
-| Névoa | `#E3F4F1` | Fundos de destaque |
-| Tinta | `#0E1B2B` | Texto e títulos |
-| Âmbar Verificado | `#F2A541` | Somente verificação, foco e avisos |
-| Areia | `#FFF4E0` | Fundo de avisos |
+| Abismo | `#050B14` | Fundo principal |
+| Fossa | `#03070D` | Base do gradiente de profundidade, rodapé |
+| Crepúsculo | `#0D2338` | Topo do gradiente, destaque de cartões |
+| Corrente | `#0A1626` | Fundos secundários, tabelas |
+| Linha | `#1B2D44` | Bordas e divisores |
+| Bioluz | `#3FE0C5` | Cor principal: links, botões, títulos de destaque |
+| Bioluz Clara | `#7FF5E0` | Face superior do símbolo, estados de foco e hover |
+| Água-viva | `#17A9AE` | Face lateral do símbolo, gradientes, gráficos |
+| Profundo | `#0E6E7A` | Face sombreada do símbolo |
+| Espuma | `#E6EEF6` | Texto e títulos |
+| Névoa | `#9FB2C6` | Texto secundário |
+| Lanterna | `#FFB86B` | Somente verificação, foco e avisos |
 
-Contraste: texto Tinta sobre branco e branco sobre Verde Comum atendem WCAG 2.2 AA. O Âmbar não é usado para texto sobre branco.
+Contraste: Espuma sobre Abismo (17:1), Névoa sobre Corrente (8:1) e texto `#03121A` sobre Bioluz (11,5:1) atendem WCAG 2.2 AA com folga. A Lanterna não é usada para texto corrido.
+
+## Elementos gráficos
+
+| Elemento | Onde aparece | Regra |
+| --- | --- | --- |
+| Tesselação de blocos | Fundo de todas as páginas, capa e selo | Opacidade de 3 % a 16 %; nunca atrás de texto sem véu escuro |
+| Gradiente de profundidade | Fundo da página | Escurece de `#0B2238` no topo a `#03070D` no fim |
+| Neve marinha | Partículas no fundo | Movimento lento; desligado com movimento reduzido |
+| Marcador hexagonal | Antes de cada título de seção | Mesmas três faces do símbolo |
+| Brilho | Botões e símbolo | Halo ciano suave; nunca em texto |
 
 ## Tipografia
 
@@ -47,5 +69,5 @@ As fontes são servidas pelo próprio site (pasta `fontes/`), sem chamadas a ter
 - **Uma ação clara por tela.** Botões preenchidos para a ação principal, contornados para a secundária.
 - **Linguagem simples primeiro.** Páginas por público explicam; documentos técnicos detalham.
 - **Prova a um clique.** Todo número leva à evidência.
-- **Acessível por padrão.** Alvos de toque de 44 px, foco visível, navegação por teclado, modo escuro automático, movimento reduzido respeitado.
+- **Acessível por padrão.** Alvos de toque de 44 px, foco visível, navegação por teclado, tema único de alto contraste, movimento reduzido respeitado.
 - **Sem rastreamento.** Nenhum script, nenhuma fonte ou recurso de terceiros.

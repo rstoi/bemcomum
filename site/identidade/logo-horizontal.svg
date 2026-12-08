@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-label="Bem Comum">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" role="img" aria-label="Bem Comum">
   <title>Bem Comum</title>
-  <circle cx="24" cy="32" r="17" fill="#0B7A75"/>
-  <circle cx="40" cy="32" r="17" fill="#5CC6B9" fill-opacity="0.85"/>
-  <path d="M32 17a17 17 0 0 1 0 30a17 17 0 0 1 0-30z" fill="#0E1B2B" fill-opacity="0.9"/>
-  <path d="M26.5 32.5l4 4l7.5-8.5" fill="none" stroke="#F2A541" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="68" y="41" font-family="Sora, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5" fill="#0E1B2B">bem<tspan fill="#0B7A75">comum</tspan></text>
-  <text x="70" y="56" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="500" letter-spacing="1.6" fill="#4A5868">TRANSPARÊNCIA VERIFICÁVEL</text>
+  <rect width="320" height="72" rx="16" fill="#050B14"/>
+  <g transform="translate(4 4)">
+    <path d="M32 7L53.65 19.5L32 32L10.35 19.5Z" fill="#7FF5E0"/>
+    <path d="M10.35 19.5L32 32V57L10.35 44.5Z" fill="#0E6E7A"/>
+    <path d="M32 32L53.65 19.5V44.5L32 57Z" fill="#17A9AE"/>
+    <path d="M24.5 19.6l5.2 3.1l9.6-7.2" fill="none" stroke="#FFB86B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="74" y="43" font-family="Sora, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5" fill="#E6EEF6">bem<tspan fill="#3FE0C5">comum</tspan></text>
+  <text x="76" y="58" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="500" letter-spacing="1.6" fill="#9FB2C6">TRANSPARÊNCIA VERIFICÁVEL</text>
 </svg>
