@@ -24,7 +24,7 @@
      "url": "https://dados.gov.br"
     },
     {
-     "tipo": "api",
+     "tipo": "dados_abertos",
      "url": "https://api.portaldatransparencia.gov.br/swagger-ui/index.html",
      "observacao": "API exige chave gratuita; a sonda verifica só a documentação"
     }
@@ -107,7 +107,7 @@
    "pontos": [
     {
      "tipo": "portal",
-     "url": "https://www.al.gov.br"
+     "url": "https://alagoas.al.gov.br"
     },
     {
      "tipo": "transparencia",
@@ -143,7 +143,7 @@
    "pontos": [
     {
      "tipo": "portal",
-     "url": "https://www.am.gov.br"
+     "url": "https://www.amazonas.am.gov.br"
     },
     {
      "tipo": "transparencia",

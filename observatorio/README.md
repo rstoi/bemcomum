@@ -26,3 +26,7 @@ Sonda diária, somente leitura, dos canais digitais públicos de 57 instituiçõ
 - Nenhum dado pessoal é coletado. A unidade observada é a instituição.
 - Resultados ficam no branch `observatorio-dados`, sem publicação no site. Publicação exige metodologia aprovada em consulta pública e revisão humana (ADR-0008).
 - Endereços estaduais com `"confirmado": false` foram inferidos de padrões de domínio e são corrigidos após a primeira execução.
+
+## Limitação conhecida: ponto de origem
+
+A sonda roda em servidores do GitHub fora do Brasil. Parte dos portais estaduais restringe ou degrada acesso internacional, o que aparece como tempo esgotado ou falha de rede sem indicar indisponibilidade para o cidadão brasileiro. Por isso cada falha recebe uma categoria (`dns`, `tls`, `tempo_esgotado`, `rede`, `http`) e falhas de rota têm segunda tentativa. Indicadores de disponibilidade só serão interpretados depois que a sonda rodar também a partir de um ponto no Brasil.
