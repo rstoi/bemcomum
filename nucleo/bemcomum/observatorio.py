@@ -14,6 +14,7 @@ import time
 import urllib.error
 import urllib.request
 import urllib.robotparser
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from typing import Callable, Iterable
@@ -21,7 +22,7 @@ from urllib.parse import urlsplit
 
 AGENTE = "BemComumObservatorio/0.1 (+https://bemcomum.app/documentos)"
 TIPOS = ("portal", "transparencia", "dados_abertos", "api")
-TIMEOUT = 20
+TIMEOUT = 15
 
 
 @dataclass
@@ -51,15 +52,42 @@ def buscar(url: str, timeout: int = TIMEOUT, limite: int = 512_000) -> Resposta:
                         f"{type(e).__name__}: {e}"[:200])
 
 
-def robots_permite(url: str, obter: Callable[[str], Resposta] = buscar) -> bool:
-    """Respeita robots.txt. Sem robots.txt legível, permite."""
+_ROBOTS: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+
+
+def robots_permite(url: str, obter: Callable[[str], Resposta] = buscar,
+                   cache: dict | None = None) -> bool:
+    """Respeita robots.txt (lido uma vez por domínio). Sem robots.txt legível, permite."""
+    cache = _ROBOTS if cache is None else cache
     p = urlsplit(url)
-    r = obter(f"{p.scheme}://{p.netloc}/robots.txt")
-    if r.status != 200 or not r.corpo:
-        return True
-    rp = urllib.robotparser.RobotFileParser()
-    rp.parse(r.corpo.decode("utf-8", "replace").splitlines())
-    return rp.can_fetch(AGENTE, url)
+    chave = f"{p.scheme}://{p.netloc}"
+    if chave not in cache:
+        r = obter(f"{chave}/robots.txt")
+        rp = None
+        if r.status == 200 and r.corpo:
+            rp = urllib.robotparser.RobotFileParser()
+            rp.parse(r.corpo.decode("utf-8", "replace").splitlines())
+        cache[chave] = rp
+    rp = cache[chave]
+    return True if rp is None else rp.can_fetch(AGENTE, url)
+
+
+def categoria_erro(status: int, erro: str | None) -> str | None:
+    """Classifica a falha para separar problema da instituição de problema de rota."""
+    if 200 <= status < 400:
+        return None
+    if status >= 400:
+        return "http"
+    e = (erro or "").lower()
+    if "name or service" in e or "name resolution" in e or "nodename" in e:
+        return "dns"
+    if "certificate" in e or "ssl" in e or "handshake" in e:
+        return "tls"
+    if "timed out" in e or "timeout" in e:
+        return "tempo_esgotado"
+    if "unreachable" in e or "reset" in e or "refused" in e or "disconnected" in e:
+        return "rede"
+    return "outro"
 
 
 def _caminho(obj, caminho: str):
@@ -81,11 +109,11 @@ def frescor_dias(corpo: bytes, caminho: str, agora: datetime) -> float | None:
 
 
 def sondar_ponto(inst: dict, ponto: dict, agora: datetime,
-                 obter: Callable[[str], Resposta] = buscar) -> dict:
+                 obter: Callable[[str], Resposta] = buscar, cache: dict | None = None) -> dict:
     url = ponto["url"]
     reg = {"data": agora.date().isoformat(), "instituicao": inst["id"], "tipo": ponto["tipo"],
            "url": url}
-    if not robots_permite(url, obter):
+    if not robots_permite(url, obter, {} if cache is None else cache):
         reg.update(status=None, ok=None, nota="bloqueado por robots.txt; não sondado")
         return reg
     r = obter(url)
@@ -99,6 +127,7 @@ def sondar_ponto(inst: dict, ponto: dict, agora: datetime,
         url_final=final,
         bytes=len(r.corpo),
         erro=r.erro,
+        categoria_erro=categoria_erro(r.status, r.erro),
     )
     if ponto["tipo"] == "api" and reg["ok"]:
         try:
@@ -112,15 +141,34 @@ def sondar_ponto(inst: dict, ponto: dict, agora: datetime,
 
 
 def sondar(catalogo: dict, agora: datetime | None = None,
-           obter: Callable[[str], Resposta] = buscar, pausa: float = 1.0) -> list[dict]:
+           obter: Callable[[str], Resposta] = buscar, pausa: float = 1.0,
+           paralelo: int = 8) -> list[dict]:
+    """Sonda as instituições em paralelo; dentro de cada uma, canais em sequência com pausa."""
     agora = agora or datetime.now(timezone.utc)
-    saida = []
-    for inst in catalogo["instituicoes"]:
+    cache: dict = {}
+
+    def uma(inst: dict) -> list[dict]:
+        regs = []
         for ponto in inst["pontos"]:
-            saida.append(sondar_ponto(inst, ponto, agora, obter))
+            regs.append(sondar_ponto(inst, ponto, agora, obter, cache))
             if pausa:
                 time.sleep(pausa)
-    return saida
+        return regs
+
+    with ThreadPoolExecutor(max_workers=max(1, paralelo)) as ex:
+        regs = [r for lote in ex.map(uma, catalogo["instituicoes"]) for r in lote]
+    # Segunda tentativa para falhas de rota (não para erros HTTP), após a primeira passada.
+    indice = {i["id"]: i for i in catalogo["instituicoes"]}
+    for k, r in enumerate(regs):
+        if r.get("ok") is False and r.get("categoria_erro") in ("tempo_esgotado", "rede", "dns"):
+            inst = indice[r["instituicao"]]
+            ponto = next(p for p in inst["pontos"] if p["url"] == r["url"])
+            novo = sondar_ponto(inst, ponto, agora, obter, cache)
+            novo["tentativas"] = 2
+            regs[k] = novo
+            if pausa:
+                time.sleep(pausa)
+    return regs
 
 
 def agregar(registros: Iterable[dict]) -> dict[str, dict]:

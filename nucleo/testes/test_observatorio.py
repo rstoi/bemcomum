@@ -61,3 +61,26 @@ def test_catalogo_rejeita_http_e_tipo_invalido():
     cat = {"instituicoes": [{"id": "z", "poder": "executivo", "esfera": "federal",
                              "pontos": [{"tipo": "blog", "url": "http://z"}]}]}
     assert len(obs.validar_catalogo(cat)) == 2
+
+
+def test_categoria_erro():
+    c = obs.categoria_erro
+    assert c(200, None) is None and c(404, "HTTP 404") == "http"
+    assert c(0, "URLError: [Errno -2] Name or service not known") == "dns"
+    assert c(0, "[SSL: CERTIFICATE_VERIFY_FAILED]") == "tls"
+    assert c(0, "timed out") == "tempo_esgotado"
+    assert c(0, "Network is unreachable") == "rede"
+
+
+def test_segunda_tentativa_recupera_falha_de_rota():
+    tent = {"n": 0}
+
+    def obter(url):
+        if url.endswith("/robots.txt"):
+            return obs.Resposta(404, url)
+        tent["n"] += 1
+        return obs.Resposta(0, url, erro="timed out") if tent["n"] == 1 else obs.Resposta(200, url, {}, b"", 10)
+
+    cat = {"instituicoes": [{"id": "x", "pontos": [{"tipo": "portal", "url": "https://x.gov.br"}]}]}
+    r = obs.sondar(cat, AGORA, obter, pausa=0)[0]
+    assert r["ok"] and r["tentativas"] == 2

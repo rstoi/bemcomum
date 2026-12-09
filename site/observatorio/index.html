@@ -96,6 +96,8 @@
 <li>Resultados ficam no branch <code>observatorio-dados</code>, sem publicação no site. Publicação exige metodologia aprovada em consulta pública e revisão humana (ADR-0008).</li>
 <li>Endereços estaduais com <code>"confirmado": false</code> foram inferidos de padrões de domínio e são corrigidos após a primeira execução.</li>
 </ul>
+<h2 id="limitacao-conhecida-ponto-de-origem">Limitação conhecida: ponto de origem</h2>
+<p>A sonda roda em servidores do GitHub fora do Brasil. Parte dos portais estaduais restringe ou degrada acesso internacional, o que aparece como tempo esgotado ou falha de rede sem indicar indisponibilidade para o cidadão brasileiro. Por isso cada falha recebe uma categoria (<code>dns</code>, <code>tls</code>, <code>tempo_esgotado</code>, <code>rede</code>, <code>http</code>) e falhas de rota têm segunda tentativa. Indicadores de disponibilidade só serão interpretados depois que a sonda rodar também a partir de um ponto no Brasil.</p>
 </div>
 <p class="acoes">Fonte desta página: <a href="https://github.com/rstoi/bemcomum/blob/main/observatorio/README.md">observatorio/README.md</a> · <a href="https://github.com/rstoi/bemcomum/edit/main/observatorio/README.md">Sugerir alteração</a> · <a href="../glossario.html">Glossário</a></p>
 </main>
