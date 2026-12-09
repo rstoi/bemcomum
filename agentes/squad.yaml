@@ -25,7 +25,7 @@ agentes:
   - id: 1
     nome: Coletor
     camada: dados
-    missao: Baixa dados de Câmara, TSE, Portal da Transparência e Transferegov com URL, data e SHA-256
+    missao: Baixa dados de Câmara, TSE, Portal da Transparência e Transferegov com URL, data e SHA-256; executa a sonda diária do Observatório de instituições (ADR-0009)
     usa_llm: false
     nivel: N2
     gatilho: diário (TSE semanal)

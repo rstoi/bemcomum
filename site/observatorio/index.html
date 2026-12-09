@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observatório de instituições · Inteligência para o Bem Comum</title>
+<meta name="description" content="Sonda diária, somente leitura, dos canais digitais públicos de 57 instituições: o Poder Executivo federal, os 27 Executivos estaduais (incluindo o Distrito Federal), a Câmara dos Deputados, o Senado F">
+<link rel="canonical" href="https://bemcomum.app/observatorio/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Inteligência para o Bem Comum">
+<meta property="og:title" content="Observatório de instituições">
+<meta property="og:description" content="Sonda diária, somente leitura, dos canais digitais públicos de 57 instituições: o Poder Executivo federal, os 27 Executivos estaduais (incluindo o Distrito Federal), a Câmara dos Deputados, o Senado F">
+<meta property="og:url" content="https://bemcomum.app/observatorio/">
+<meta name="theme-color" content="#050B14">
+<meta property="og:image" content="https://bemcomum.app/identidade/compartilhamento.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fontes/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../identidade/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="barra">
+<a class="marca" href="../index.html" aria-label="Bem Comum, página inicial"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7L53.65 19.5L32 32L10.35 19.5Z" fill="#7FF5E0"/><path d="M10.35 19.5L32 32V57L10.35 44.5Z" fill="#0E6E7A"/><path d="M32 32L53.65 19.5V44.5L32 57Z" fill="#17A9AE"/><path d="M24.5 19.6l5.2 3.1l9.6-7.2" fill="none" stroke="#FFB86B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav class="nav-desktop" aria-label="Principal"><a href="../index.html">Início</a><a href="../como-funciona.html">Como funciona</a><a href="../ia-transparente.html">IA transparente</a><a href="../eleitores.html">Eleitores</a><a href="../parlamentares.html">Parlamentares</a><a href="../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../documentos.html">Documentos</a></nav>
+<details class="nav-movel"><summary aria-label="Abrir menu">Menu</summary><nav aria-label="Principal"><a href="../index.html">Início</a><a href="../como-funciona.html">Como funciona</a><a href="../ia-transparente.html">IA transparente</a><a href="../eleitores.html">Eleitores</a><a href="../parlamentares.html">Parlamentares</a><a href="../imprensa-e-pesquisa.html">Imprensa e pesquisa</a><a href="../documentos.html">Documentos</a></nav></details>
+</div></header>
+<div class="status" role="note"><p><strong>Em construção:</strong> ainda não há perfis nem selos publicados. Primeiro ciclo público previsto para o fim de 2027. <a href="../especificacoes/roadmap.html">Ver cronograma</a></p></div>
+<main id="conteudo">
+<p class="trilha"><a href="../index.html">Início</a> › <a href="../documentos.html">Documentos</a> › Observatório de instituições</p><div class="texto-largo">
+<h1 id="observatorio-de-instituicoes">Observatório de instituições</h1>
+<p>Sonda diária, somente leitura, dos canais digitais públicos de 57 instituições: o Poder Executivo federal, os 27 Executivos estaduais (incluindo o Distrito Federal), a Câmara dos Deputados, o Senado Federal e os 27 Legislativos estaduais (incluindo a Câmara Legislativa do DF). Decisão em <a href="../especificacoes/adr/0009-observatorio-de-instituicoes.html">ADR-0009</a>.</p>
+<div class="tabela"><table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-rotulo="Arquivo"><code>instituicoes.json</code></td>
+<td data-rotulo="Conteúdo">Catálogo das instituições e dos canais sondados</td>
+</tr>
+<tr>
+<td data-rotulo="Arquivo"><code>../nucleo/bemcomum/observatorio.py</code></td>
+<td data-rotulo="Conteúdo">Sonda, agregação e validação do catálogo</td>
+</tr>
+<tr>
+<td data-rotulo="Arquivo"><code>../scripts/observatorio.py</code></td>
+<td data-rotulo="Conteúdo">Execução diária</td>
+</tr>
+<tr>
+<td data-rotulo="Arquivo"><code>../.github/workflows/observatorio.yml</code></td>
+<td data-rotulo="Conteúdo">Agendamento às 03h17 de Brasília</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="o-que-e-medido">O que é medido</h2>
+<div class="tabela"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Definição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-rotulo="Medida">Disponibilidade</td>
+<td data-rotulo="Definição">Proporção de canais que responderam com status 2xx ou 3xx</td>
+</tr>
+<tr>
+<td data-rotulo="Medida">Latência</td>
+<td data-rotulo="Definição">Mediana do tempo de resposta, em milissegundos</td>
+</tr>
+<tr>
+<td data-rotulo="Medida">Segurança de transporte</td>
+<td data-rotulo="Definição">Canais com HTTPS e cabeçalho HSTS</td>
+</tr>
+<tr>
+<td data-rotulo="Medida">Dados abertos</td>
+<td data-rotulo="Definição">Existência de portal de dados abertos ou API respondendo</td>
+</tr>
+<tr>
+<td data-rotulo="Medida">Frescor</td>
+<td data-rotulo="Definição">Dias entre o registro mais recente da API e a data da sonda</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="regras">Regras</h2>
+<ul>
+<li>Uma requisição por canal por dia, com pausa entre requisições e identificação do agente no cabeçalho <code>User-Agent</code>.</li>
+<li><code>robots.txt</code> é respeitado; canal bloqueado fica registrado como não sondado.</li>
+<li>Nenhum dado pessoal é coletado. A unidade observada é a instituição.</li>
+<li>Resultados ficam no branch <code>observatorio-dados</code>, sem publicação no site. Publicação exige metodologia aprovada em consulta pública e revisão humana (ADR-0008).</li>
+<li>Endereços estaduais com <code>"confirmado": false</code> foram inferidos de padrões de domínio e são corrigidos após a primeira execução.</li>
+</ul>
+</div>
+<p class="acoes">Fonte desta página: <a href="https://github.com/rstoi/bemcomum/blob/main/observatorio/README.md">observatorio/README.md</a> · <a href="https://github.com/rstoi/bemcomum/edit/main/observatorio/README.md">Sugerir alteração</a> · <a href="../glossario.html">Glossário</a></p>
+</main>
+<footer><div class="barra">
+<a class="marca" href="../index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 7L53.65 19.5L32 32L10.35 19.5Z" fill="#7FF5E0"/><path d="M10.35 19.5L32 32V57L10.35 44.5Z" fill="#0E6E7A"/><path d="M32 32L53.65 19.5V44.5L32 57Z" fill="#17A9AE"/><path d="M24.5 19.6l5.2 3.1l9.6-7.2" fill="none" stroke="#FFB86B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>bem<b>comum</b></span></a>
+<nav aria-label="Rodapé"><a href="../especificacoes/documento-fundacional.html">Documento fundacional</a><a href="../cinco-ondas.html">Cinco ondas</a><a href="../participe.html">Participe</a><a href="../especificacoes/codigo-de-conduta.html">Código de Conduta</a><a href="../especificacoes/metodologia-perfil.html">Metodologia</a><a href="../GOVERNANCE.html">Governança</a><a href="../especificacoes/roadmap.html">Cronograma</a><a href="../perguntas-frequentes.html">Perguntas frequentes</a><a href="../glossario.html">Glossário</a><a href="../agentes/index.html">Squad de agentes</a><a href="../identidade/index.html">Identidade visual</a><a href="../repositorio.html">Sobre o repositório</a><a href="https://github.com/rstoi/bemcomum">GitHub</a></nav>
+<p>Publicação automática do repositório <a href="https://github.com/rstoi/bemcomum">rstoi/bemcomum</a>. Projeto apartidário, sem financiamento de quem é avaliado. Textos sob CC BY-SA 4.0; código sob MIT.</p>
+</div></footer>
+</body>
+</html>
