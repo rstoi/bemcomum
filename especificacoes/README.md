@@ -24,5 +24,6 @@ Documentos vivos. Licença CC BY-SA 4.0.
 | [0006](adr/0006-aderencia-ao-publico.md) | Métrica de aderência ao público | Proposta, em consulta pública |
 | [0007](adr/0007-indice-de-adesao-tecnologica.md) | Índice de Adesão Tecnológica dos atores públicos | Proposta, em consulta pública |
 | [0008](adr/0008-modo-fundador-e-agente-de-desenvolvimento.md) | Modo fundador e Agente de Desenvolvimento Organizacional | Proposta, em consulta pública |
+| [0009](adr/0009-observatorio-de-instituicoes.md) | Observatório de instituições | Proposta, em consulta pública |
 
 Todo o histórico permanece público.

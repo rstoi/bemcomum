@@ -1,0 +1,955 @@
+{
+ "versao": "0.1.0",
+ "atualizado_em": "2026-12-09",
+ "nota": "Catálogo inicial. Endereços estaduais com confirmado=false são validados pela primeira execução da sonda e corrigidos por revisão.",
+ "instituicoes": [
+  {
+   "id": "executivo-federal",
+   "nome": "Poder Executivo Federal",
+   "poder": "executivo",
+   "esfera": "federal",
+   "uf": null,
+   "confirmado": true,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.gov.br/pt-br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://portaldatransparencia.gov.br"
+    },
+    {
+     "tipo": "dados_abertos",
+     "url": "https://dados.gov.br"
+    },
+    {
+     "tipo": "api",
+     "url": "https://api.portaldatransparencia.gov.br/swagger-ui/index.html",
+     "observacao": "API exige chave gratuita; a sonda verifica só a documentação"
+    }
+   ]
+  },
+  {
+   "id": "camara-dos-deputados",
+   "nome": "Câmara dos Deputados",
+   "poder": "legislativo",
+   "esfera": "federal",
+   "uf": null,
+   "confirmado": true,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.camara.leg.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.camara.leg.br/transparencia/"
+    },
+    {
+     "tipo": "api",
+     "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?ordem=DESC&ordenarPor=dataHoraRegistro&itens=1",
+     "frescor": "dados.0.dataHoraRegistro"
+    }
+   ]
+  },
+  {
+   "id": "senado-federal",
+   "nome": "Senado Federal",
+   "poder": "legislativo",
+   "esfera": "federal",
+   "uf": null,
+   "confirmado": true,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www12.senado.leg.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www12.senado.leg.br/transparencia"
+    },
+    {
+     "tipo": "dados_abertos",
+     "url": "https://www12.senado.leg.br/dados-abertos"
+    },
+    {
+     "tipo": "api",
+     "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json"
+    }
+   ]
+  },
+  {
+   "id": "governo-ac",
+   "nome": "Poder Executivo — Acre",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "AC",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.ac.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.ac.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-al",
+   "nome": "Poder Executivo — Alagoas",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "AL",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.al.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-ap",
+   "nome": "Poder Executivo — Amapá",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "AP",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://portal.ap.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.ap.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-am",
+   "nome": "Poder Executivo — Amazonas",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "AM",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.am.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.am.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-ba",
+   "nome": "Poder Executivo — Bahia",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "BA",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.ba.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.ba.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-ce",
+   "nome": "Poder Executivo — Ceará",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "CE",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.ce.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.ce.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-df",
+   "nome": "Poder Executivo — Distrito Federal",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "DF",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.df.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.df.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-es",
+   "nome": "Poder Executivo — Espírito Santo",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "ES",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.es.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.es.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-go",
+   "nome": "Poder Executivo — Goiás",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "GO",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.go.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.go.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-ma",
+   "nome": "Poder Executivo — Maranhão",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "MA",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.ma.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.ma.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-mt",
+   "nome": "Poder Executivo — Mato Grosso",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "MT",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.mt.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.mt.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-ms",
+   "nome": "Poder Executivo — Mato Grosso do Sul",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "MS",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.ms.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.ms.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-mg",
+   "nome": "Poder Executivo — Minas Gerais",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "MG",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.mg.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.mg.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-pa",
+   "nome": "Poder Executivo — Pará",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "PA",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.pa.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.pa.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-pb",
+   "nome": "Poder Executivo — Paraíba",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "PB",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.pb.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.pb.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-pr",
+   "nome": "Poder Executivo — Paraná",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "PR",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.parana.pr.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.pr.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-pe",
+   "nome": "Poder Executivo — Pernambuco",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "PE",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.pe.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.pe.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-pi",
+   "nome": "Poder Executivo — Piauí",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "PI",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.pi.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.pi.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-rj",
+   "nome": "Poder Executivo — Rio de Janeiro",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "RJ",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.rj.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.rj.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-rn",
+   "nome": "Poder Executivo — Rio Grande do Norte",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "RN",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.rn.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.rn.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-rs",
+   "nome": "Poder Executivo — Rio Grande do Sul",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "RS",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://estado.rs.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.rs.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-ro",
+   "nome": "Poder Executivo — Rondônia",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "RO",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.ro.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.ro.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-rr",
+   "nome": "Poder Executivo — Roraima",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "RR",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://portal.rr.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.rr.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-sc",
+   "nome": "Poder Executivo — Santa Catarina",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "SC",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.sc.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.sc.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-sp",
+   "nome": "Poder Executivo — São Paulo",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "SP",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.sp.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.sp.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-se",
+   "nome": "Poder Executivo — Sergipe",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "SE",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.se.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.se.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "governo-to",
+   "nome": "Poder Executivo — Tocantins",
+   "poder": "executivo",
+   "esfera": "estadual",
+   "uf": "TO",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.to.gov.br"
+    },
+    {
+     "tipo": "transparencia",
+     "url": "https://www.transparencia.to.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-ac",
+   "nome": "Assembleia Legislativa — Acre",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "AC",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.ac.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-al",
+   "nome": "Assembleia Legislativa — Alagoas",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "AL",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.al.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-ap",
+   "nome": "Assembleia Legislativa — Amapá",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "AP",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.ap.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-am",
+   "nome": "Assembleia Legislativa — Amazonas",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "AM",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.aleam.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-ba",
+   "nome": "Assembleia Legislativa — Bahia",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "BA",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.ba.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-ce",
+   "nome": "Assembleia Legislativa — Ceará",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "CE",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.ce.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-df",
+   "nome": "Câmara Legislativa do Distrito Federal",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "DF",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.cl.df.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-es",
+   "nome": "Assembleia Legislativa — Espírito Santo",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "ES",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.es.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-go",
+   "nome": "Assembleia Legislativa — Goiás",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "GO",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://portal.al.go.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-ma",
+   "nome": "Assembleia Legislativa — Maranhão",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "MA",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.ma.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-mt",
+   "nome": "Assembleia Legislativa — Mato Grosso",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "MT",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.mt.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-ms",
+   "nome": "Assembleia Legislativa — Mato Grosso do Sul",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "MS",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.ms.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-mg",
+   "nome": "Assembleia Legislativa — Minas Gerais",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "MG",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.almg.gov.br"
+    },
+    {
+     "tipo": "dados_abertos",
+     "url": "https://dadosabertos.almg.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-pa",
+   "nome": "Assembleia Legislativa — Pará",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "PA",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.alepa.pa.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-pb",
+   "nome": "Assembleia Legislativa — Paraíba",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "PB",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.pb.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-pr",
+   "nome": "Assembleia Legislativa — Paraná",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "PR",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.assembleia.pr.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-pe",
+   "nome": "Assembleia Legislativa — Pernambuco",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "PE",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.alepe.pe.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-pi",
+   "nome": "Assembleia Legislativa — Piauí",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "PI",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.pi.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-rj",
+   "nome": "Assembleia Legislativa — Rio de Janeiro",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "RJ",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.alerj.rj.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-rn",
+   "nome": "Assembleia Legislativa — Rio Grande do Norte",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "RN",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.rn.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-rs",
+   "nome": "Assembleia Legislativa — Rio Grande do Sul",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "RS",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.rs.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-ro",
+   "nome": "Assembleia Legislativa — Rondônia",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "RO",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.ro.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-rr",
+   "nome": "Assembleia Legislativa — Roraima",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "RR",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.rr.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-sc",
+   "nome": "Assembleia Legislativa — Santa Catarina",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "SC",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.alesc.sc.gov.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-sp",
+   "nome": "Assembleia Legislativa — São Paulo",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "SP",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.sp.gov.br"
+    },
+    {
+     "tipo": "dados_abertos",
+     "url": "https://www.al.sp.gov.br/dados-abertos/"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-se",
+   "nome": "Assembleia Legislativa — Sergipe",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "SE",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://al.se.leg.br"
+    }
+   ]
+  },
+  {
+   "id": "legislativo-to",
+   "nome": "Assembleia Legislativa — Tocantins",
+   "poder": "legislativo",
+   "esfera": "estadual",
+   "uf": "TO",
+   "confirmado": false,
+   "pontos": [
+    {
+     "tipo": "portal",
+     "url": "https://www.al.to.leg.br"
+    }
+   ]
+  }
+ ]
+}
