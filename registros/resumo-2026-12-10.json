@@ -1,0 +1,615 @@
+{
+ "executivo-federal": {
+  "sondagens": 4,
+  "disponibilidade": 0.75,
+  "latencia_mediana_ms": 561,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "api",
+   "dados_abertos",
+   "portal"
+  ],
+  "tem_dados_abertos": true,
+  "frescor_dias_max": null
+ },
+ "camara-dos-deputados": {
+  "sondagens": 3,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1362,
+  "https_hsts": 0.667,
+  "canais_ativos": [
+   "api",
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": true,
+  "frescor_dias_max": 0.22
+ },
+ "senado-federal": {
+  "sondagens": 4,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1759,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "api",
+   "dados_abertos",
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": true,
+  "frescor_dias_max": null
+ },
+ "governo-ac": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1622,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-al": {
+  "sondagens": 2,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-ap": {
+  "sondagens": 2,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-am": {
+  "sondagens": 2,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-ba": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 6930,
+  "https_hsts": 0.5,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-ce": {
+  "sondagens": 2,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-df": {
+  "sondagens": 2,
+  "disponibilidade": 0.5,
+  "latencia_mediana_ms": 792,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-es": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1518,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-go": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 3004,
+  "https_hsts": 0.5,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-ma": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 4114,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-mt": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 2833,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-ms": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1144,
+  "https_hsts": 0.5,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-mg": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1208,
+  "https_hsts": 0.5,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-pa": {
+  "sondagens": 2,
+  "disponibilidade": 0.5,
+  "latencia_mediana_ms": 1899,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-pb": {
+  "sondagens": 2,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-pr": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 3475,
+  "https_hsts": 0.5,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-pe": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 3573,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-pi": {
+  "sondagens": 2,
+  "disponibilidade": 0.5,
+  "latencia_mediana_ms": 1563,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-rj": {
+  "sondagens": 2,
+  "disponibilidade": 0.5,
+  "latencia_mediana_ms": 1971,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-rn": {
+  "sondagens": 2,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-rs": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 2637,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-ro": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1547,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-rr": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 3519,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-sc": {
+  "sondagens": 2,
+  "disponibilidade": 0.5,
+  "latencia_mediana_ms": 755,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-sp": {
+  "sondagens": 2,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1254,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal",
+   "transparencia"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-se": {
+  "sondagens": 2,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "governo-to": {
+  "sondagens": 2,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-ac": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 4255,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-al": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 942,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-ap": {
+  "sondagens": 1,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-am": {
+  "sondagens": 1,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-ba": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1569,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-ce": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1993,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-df": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 4614,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-es": {
+  "sondagens": 1,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-go": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 2415,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-ma": {
+  "sondagens": 1,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-mt": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 4578,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-ms": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 2731,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-mg": {
+  "sondagens": 2,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-pa": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1471,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-pb": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 5359,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-pr": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 2531,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-pe": {
+  "sondagens": 1,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-pi": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1283,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-rj": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 2980,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-rn": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 2754,
+  "https_hsts": 0.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-rs": {
+  "sondagens": 1,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-ro": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1808,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-rr": {
+  "sondagens": 1,
+  "disponibilidade": 0.0,
+  "latencia_mediana_ms": null,
+  "https_hsts": null,
+  "canais_ativos": [],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-sc": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1867,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-sp": {
+  "sondagens": 2,
+  "disponibilidade": 0.5,
+  "latencia_mediana_ms": 1285,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-se": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 4162,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ },
+ "legislativo-to": {
+  "sondagens": 1,
+  "disponibilidade": 1.0,
+  "latencia_mediana_ms": 1635,
+  "https_hsts": 1.0,
+  "canais_ativos": [
+   "portal"
+  ],
+  "tem_dados_abertos": false,
+  "frescor_dias_max": null
+ }
+}
